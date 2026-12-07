@@ -1,21 +1,1573 @@
 [
-{"date":"2026-12-06","titre":"Bitcoin en chute libre après une fausse rumeur, la Fed s'apprête à monter ses taux","weekend":true,"marches":[{"nom":"CAC 40","variation":2.9,"note":"Belle semaine pour les 40 grandes entreprises françaises, à 8 347 points, malgré un petit recul vendredi (−0,2 %)."},{"nom":"S&P 500","variation":0.0,"note":"Semaine à plat pour les 500 grandes entreprises américaines (7 297 points), après une chute de 1,5 % vendredi."},{"nom":"Nasdaq","variation":0.2,"note":"L'indice des valeurs tech termine quasi stable sur la semaine, mais a plongé de 2,4 % vendredi."},{"nom":"Bitcoin","variation":null,"note":"Passé sous 41 000 $ samedi, au plus bas depuis janvier 2024, avant de remonter vers 43 500 $ : sa pire semaine depuis 2022."},{"nom":"Or","variation":null,"note":"Vers 3 793 $ l'once vendredi (+1,6 % sur la journée) : les investisseurs inquiets cherchent un placement jugé sûr."},{"nom":"Pétrole (Brent)","variation":null,"note":"Vers 91,6 $ le baril, quasiment revenu à son niveau du début de semaine malgré les attaques de pétroliers dans le Golfe."}],"recap_semaine":["Paris s'en sort bien (+2,9 %) pendant que Wall Street fait du surplace.","Vendredi, l'IA refait peur : Nvidia recule de près de 8 % sur un possible retard de ses comptes.","Les cryptos s'effondrent, l'or monte : la prudence domine avant la Fed."],"actus_eco":[{"titre":"Une fausse rumeur fait plonger le bitcoin","texte":"Une rumeur sur X affirmait qu'OpenAI aurait trouvé comment casser la protection des cryptos. OpenAI a démenti, mais le bitcoin a quand même chuté sous 41 000 $ samedi, avec plus de 3,6 milliards de dollars de paris forcés de fermer.","pourquoi":"Ça montre à quel point les cryptos réagissent fort à la peur, même sans fait confirmé."},{"titre":"La Fed devrait remonter ses taux mercredi","texte":"La banque centrale américaine se réunit le 9 décembre et une hausse de 0,25 point (vers 4-4,25 %) est largement attendue, car l'inflation reste au-dessus de son objectif de 2 %.","pourquoi":"Des taux plus hauts rendent l'emprunt plus cher et pèsent souvent sur la Bourse."},{"titre":"Nvidia inquiète Wall Street","texte":"Le géant des puces pour l'IA a perdu près de 8 % vendredi : selon Semafor, il pourrait retarder la publication de ses comptes trimestriels.","pourquoi":"Nvidia est un pilier de la Bourse américaine : quand il tousse, tout le marché s'enrhume."}],"mot":{"terme":"Liquidation (forcée)","definition":"Quand un investisseur parie avec de l'argent emprunté et que le prix va dans le mauvais sens, la plateforme ferme automatiquement sa position pour se rembourser. Il perd alors sa mise, et ces ventes forcées accélèrent la chute.","exemple":"Ce week-end, plus de 3,6 milliards de dollars de paris sur les cryptos ont été liquidés en 24 heures, ce qui a amplifié la plongée du bitcoin."},"actu":["🇫🇷 Budget 2027 : le Sénat poursuit l'examen du texte avant son vote prévu le 9 décembre.","🌍 Golfe : nouvelles attaques de pétroliers près des Émirats et un F-16 américain abattu près d'Oman, pilote sauvé.","🤖 Tech : en Australie, une police d'écriture « Sans AI » promet de rendre les textes illisibles pour les IA.","⚽ Ligue 1 : le PSG gagne 2-0 à Toulouse ; Lens chute 0-1 à domicile contre Le Havre. En Angleterre, Chelsea écrase Liverpool 3-0."],"a_surveiller":["Aujourd'hui dimanche : marchés fermés, mais le bitcoin, lui, s'échange 24h/24 — à suivre après sa chute.","Cette semaine : décision de la Fed mercredi 9 et chiffres de l'inflation américaine jeudi 10."],"sources":["https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178","https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/","https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html","https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december","https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco","https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets","https://tradingeconomics.com/articles/12042026175734.htm","https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries","https://www.timesofisrael.com/liveblog-december-05-2026/","https://www.actu-alt-plus.com/idees-solutions/budget-2027-senat-calendrier-vote-9-decembre/43576/","https://newsprisma.com/en/archive/2026-12-06/","https://www.espn.com.au/football/match/_/gameId/401876378","https://www.eurofootnews.net/foot-europeen-chelsea-corrige-liverpool-lorient-simpose-a-strasbourg-lens-chute-face-au-havre-tous-les-resultats-du-samedi-5-decembre-2026/05/12/2026/"]},
-{"date":"2026-12-05","titre":"Nvidia dans la tourmente, l'emploi américain recule : la semaine finit mal à Wall Street","weekend":true,"marches":[{"nom":"CAC 40","variation":2.35,"note":"Sur la semaine, l'indice des 40 grandes entreprises françaises grimpe à 8 347 points, malgré un léger recul vendredi (−0,2 %)."},{"nom":"S&P 500","variation":0.0,"note":"Semaine à plat pour les 500 grandes entreprises américaines, après une chute de 1,5 % vendredi, vers 7 297 points."},{"nom":"Nasdaq","variation":0.2,"note":"L'indice tech finit la semaine quasi stable, mais a plongé de 2,4 % vendredi avec la chute de Nvidia."},{"nom":"Bitcoin","variation":-14.0,"note":"Vers 51 700 $ vendredi, au plus bas depuis août 2024, sur la peur que les codes qui protègent les cryptos soient un jour cassés."},{"nom":"Or","variation":5.0,"note":"Bondit à environ 3 820 $ l'once : les investisseurs inquiets se réfugient dans ce placement jugé sûr."},{"nom":"Pétrole (Brent)","variation":-4.2,"note":"Recule vers 91 $ le baril sur la semaine, malgré les tensions dans le détroit d'Ormuz."}],"recap_semaine":["Paris gagne 2,35 % grâce à de fortes séances mardi et mercredi, quand Wall Street fait du surplace.","Les cryptos plongent (bitcoin −14 %) et l'or s'envole (+5 %) : la prudence domine.","Vendredi, l'IA refait peur : chute de Nvidia et doutes sur la croissance d'OpenAI."],"actus_eco":[{"titre":"Nvidia chute d'environ 11 %","texte":"Le géant des puces pour l'IA a raté la date limite pour publier son rapport trimestriel auprès du gendarme boursier américain (la SEC), après avoir trouvé des failles dans ses contrôles internes. Il enquête aussi sur les liens de son patron Jensen Huang avec une femme d'affaires soupçonnée d'attaches avec le renseignement chinois.","pourquoi":"Nvidia est l'une des plus grosses entreprises au monde : quand elle tousse, tout le secteur tech et les indices boursiers trinquent."},{"titre":"L'emploi américain recule en novembre","texte":"Les États-Unis ont perdu 6 000 emplois en novembre, alors que les économistes en attendaient 86 000 de plus. Le taux de chômage, lui, reste autour de 4 %.","pourquoi":"Un marché du travail qui ralentit peut annoncer une économie qui faiblit, et pousser la banque centrale américaine à baisser ses taux."},{"titre":"OpenAI sous ses objectifs","texte":"Selon le Wall Street Journal, la croissance d'OpenAI (créateur de ChatGPT) est nettement inférieure à ses objectifs. À Paris, Soitec (−5 %) et STMicroelectronics (−3,5 %) ont reculé.","pourquoi":"Cela relance la question : les milliards dépensés dans l'IA rapporteront-ils assez ?"}],"mot":{"terme":"Rapport sur l'emploi américain (« NFP »)","definition":"Publié chaque mois par le gouvernement américain, il indique combien d'emplois ont été créés ou détruits hors secteur agricole (« Non-Farm Payrolls ») et le taux de chômage. C'est l'un des chiffres les plus suivis par les marchés, car il montre la santé de la première économie mondiale.","exemple":"Vendredi, le rapport a montré 6 000 emplois perdus en novembre, contre 86 000 créations attendues."},"actu":["🇫🇷 Budget 2027 : le Sénat finit l'examen des dépenses le 9 décembre ; le gouvernement envisage loi spéciale, ordonnances ou 49.3 faute d'accord.","🌍 Iran : les Gardiens de la révolution affirment que trois pétroliers ont heurté des mines dans le détroit d'Ormuz (non vérifié de façon indépendante).","💻 Tech : Nvidia enquête aussi sur des soupçons de détournement de ses puces IA vers la Chine.","⚽ Ligue 1 : le PSG gagne 2-0 à Toulouse, 10e victoire de suite, et compte 9 points d'avance sur le Paris FC."],"a_surveiller":["Lyon : grève dans les transports TCL pendant la Fête des Lumières (métro B à l'arrêt) ; appel des Gilets jaunes à converger vers Paris.","Lundi 7 décembre : conférence de presse du Premier ministre sur le budget."],"sources":["https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html","https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178","https://globicus.com/daily-markets-2026-12-04/","https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html","https://cryptonews.net/news/bitcoin/33848719/","https://echosplus.com/2026/12/05/budget-2027-loi-speciale-ordonnances-ou-49-3-les-trois-scenarios-du-gouvernement/","https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/","https://www.lestitisdupsg.fr/a-la-une/%F0%9F%93%9D13j-l1-la-passe-de-10-a-toulouse-pour-le-psg-0-2/","https://mavigilance.fr/jour/2026-12-05"]},
-{"date":"2026-12-04","titre":"Le bitcoin s'effondre, l'or brille : la peur des pirates du futur secoue les cryptos","weekend":false,"marches":[{"nom":"CAC 40","variation":0.08,"note":"Quasi stable à 8 366 points après un bond de 1,72 % la veille ; STMicroelectronics (+5,5 %) a compensé la chute de Stellantis (−6 %)."},{"nom":"S&P 500","variation":0.07,"note":"Les 500 plus grandes entreprises américaines finissent à peine dans le vert, vers 7 406 points."},{"nom":"Nasdaq","variation":0.34,"note":"L'indice tech progresse, porté par les sociétés de cybersécurité comme Palo Alto Networks (+14 %)."},{"nom":"Bitcoin","variation":-9.0,"note":"Chute vers 54 300 $, plus bas depuis plus de deux ans, sur la crainte que l'IA et l'informatique quantique cassent un jour les codes qui protègent les cryptos."},{"nom":"Or","variation":2.36,"note":"Monte à 3 766 $ l'once : les investisseurs inquiets se rabattent sur ce placement jugé sûr."},{"nom":"Pétrole (Brent)","variation":-0.64,"note":"Recule vers 94,7 $ le baril malgré les attaques de pétroliers dans le détroit d'Ormuz (chiffre en cours de séance)."}],"recap_semaine":[],"actus_eco":[{"titre":"Krach du bitcoin","texte":"Le bitcoin a perdu environ 9 % jeudi, et les valeurs liées aux cryptos ont suivi (Coinbase −7 %, Strategy −12 %). En cause : la peur que l'IA et les futurs ordinateurs quantiques puissent percer les systèmes de chiffrement qui protègent les portefeuilles.","pourquoi":"Les cryptos n'ont pas de « plancher » : quand la confiance vacille, leur prix peut chuter très vite."},{"titre":"Stellantis plonge après un avis négatif d'UBS","texte":"La banque UBS conseille désormais de vendre l'action Stellantis (Peugeot, Fiat, Jeep), qui a perdu 6 % à 3,20 €. Elle doute que le groupe gagne assez d'argent en 2027, face aux difficultés aux États-Unis et à la concurrence chinoise.","pourquoi":"Un simple avis d'une grande banque peut faire bouger fortement le cours d'une entreprise."},{"titre":"Le dollar au plus haut depuis 21 mois","texte":"Les marchés estiment probable que la banque centrale américaine (la Fed) remonte ses taux lors de sa réunion des 8 et 9 décembre. Résultat : le dollar se renforce et l'euro tourne autour de 1,085 $, près de ses plus bas depuis 20 mois.","pourquoi":"Un euro plus faible rend les voyages et produits achetés en dollars plus chers pour nous."}],"mot":{"terme":"Valeur refuge","definition":"Un placement vers lequel les investisseurs se tournent quand ils ont peur, parce qu'il est réputé garder sa valeur dans la tempête. L'or en est l'exemple le plus classique.","exemple":"Jeudi, pendant que le bitcoin chutait de 9 %, l'or a grimpé de 2,4 % : les investisseurs ont cherché un abri."},"actu":["🇫🇷 France : 2026 est l'année la plus chaude jamais enregistrée dans le pays, marquée par les canicules et les incendies.","🌍 Monde : la Russie a frappé un centre commercial à Kyiv ; les États-Unis (Marco Rubio) soutiennent un plan polonais pour abattre des missiles russes au-dessus de l'Ukraine.","💻 Tech : devant le Sénat américain, le patron de Nvidia Jensen Huang a été interrogé sur les exportations de puces d'IA vers la Chine.","⚽ Sport : le PSG jouera la finale de la Coupe intercontinentale le 16 décembre à 17 h au Qatar, diffusée sur M6."],"a_surveiller":["14 h 30 : rapport sur l'emploi américain de novembre, très suivi car il peut influencer la décision de la Fed.","La semaine prochaine (8-9 décembre) : réunion de la Fed, avec une hausse de taux jugée probable par les marchés."],"sources":["https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026","https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/","https://finscans.com/fr/news/2026/12/03/les-prix-du-petrole-glissent-a-8660-et-9472-sur-fond-de","https://finscans.com/fr/news/2026/12/04/le-dollar-atteint-des-sommets-de-21-mois-alors-que-le","https://finscans.com/fr/news/2026/12/02/eurusd-glisse-a-10856-alors-que-les-paris-sur-une-hausse","https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning","https://english.dainikjagranmpcg.com/international/global-news-today-six-mps-quit-bennett%E2%80%99s-party-trump-backs/article-48536","https://actu-alt-plus.com/le-cri-joyeux/coupe-intercontinentale-psg-2026-date-heure-chaine-finale/45770"]},
-{"date":"2026-12-03","titre":"Warren Buffett s'éteint, Airbus fait décoller Paris","weekend":false,"marches":[{"nom":"CAC 40","variation":1.72,"note":"L'indice des 40 grandes entreprises françaises bondit vers 8 359 points, tiré par Airbus (+6,4 %)."},{"nom":"S&P 500","variation":-0.04,"note":"Les 500 grandes entreprises américaines font du surplace à 7 401 points : la santé monte, la tech recule."},{"nom":"Nasdaq","variation":-0.45,"note":"L'indice riche en tech recule à 24 689 points, plombé par les fabricants de puces (Nvidia −2,2 %)."},{"nom":"Pétrole (Brent)","variation":1.39,"note":"Le baril monte vers 96 $ : l'Iran menace les installations pétrolières de la région et des navires sont attaqués près du détroit d'Ormuz."},{"nom":"Bitcoin","variation":-2.09,"note":"La cryptomonnaie repasse sous 60 000 $, après déjà −25 % en novembre."}],"recap_semaine":[],"actus_eco":[{"titre":"Warren Buffett est mort à 96 ans","texte":"L'investisseur américain le plus célèbre, qui a bâti le conglomérat Berkshire Hathaway, s'est éteint. Il avait quitté la présidence du groupe en septembre.","pourquoi":"Sa méthode (acheter de bonnes entreprises et les garder longtemps) a inspiré des millions d'épargnants dans le monde."},{"titre":"Airbus livre plus d'avions que prévu","texte":"L'avionneur aurait livré environ 90 appareils en novembre, contre 73 à 83 attendus par les analystes. Son action a gagné 6,4 %.","pourquoi":"Airbus est l'un des poids lourds du CAC 40 : quand il monte fort, il entraîne tout l'indice."},{"titre":"Safran veut racheter le grec Theon","texte":"Le motoriste négocie l'achat de 70,1 % de Theon International (lunettes de vision nocturne) à 47 € par action, soit 61 % au-dessus du dernier cours. L'action Theon a bondi de plus de 40 %.","pourquoi":"Safran se renforce dans la défense, un secteur qui profite de la hausse des budgets militaires en Europe."}],"mot":{"terme":"Prime de rachat","definition":"C'est l'écart entre le prix qu'un acheteur propose pour une entreprise cotée et son cours en Bourse juste avant. Elle sert à convaincre les actionnaires de vendre leurs actions.","exemple":"Safran propose 47 € par action Theon, soit une prime de 61 % : l'action valait environ 29 € avant l'annonce."},"actu":["🇫🇷 France : Sébastien Lecornu envisagerait un remaniement du gouvernement début janvier, selon plusieurs médias.","🌍 Monde : les affrontements entre l'Iran et les États-Unis s'intensifient dans le détroit d'Ormuz, passage clé du pétrole mondial.","💻 Tech : le patron de Nvidia, Jensen Huang, est entendu aujourd'hui par une commission du Sénat américain sur les exportations de puces vers la Chine.","⚽ Sport : en Liga, Barcelone bat l'Atlético de Madrid 2-1 ; le Real Madrid écrase la Real Sociedad 4-0."],"a_surveiller":["L'audition de Jensen Huang (Nvidia) au Sénat américain, qui peut faire bouger les valeurs tech.","Les investisseurs se préparent au rapport sur l'emploi américain de vendredi, avant la décision de la Fed (banque centrale américaine) le 9 décembre."],"sources":["https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026","https://nglobenews.com/fr/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02","https://hyperdash.com/news/crude-climbs-on-mideast-tensions-as-wall-street-points-to-a-mixed-open-buffett-dies-at-96","https://www.fxempire.com/forecasts/article/dollar-yields-and-oil-rise-together-usd-jpy-161-gold-3629-and-bitcoin-below-60k-1649299","https://www.cnews.fr/monde/2026-12-02/le-milliardaire-et-celebre-investisseur-americain-warren-buffett-est-mort-lage-de","https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/","https://fr.qz.com/sebastien-lecornu-prevoit-remaniement-gouvernement-janvier-ministres-120226","https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/","https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/","https://www.footmercato.net/live/2026-12-02"]},
-{"date":"2026-12-02","titre":"Les puces font grimper Paris et Wall Street, le pétrole s'envole de 5 %","weekend":false,"marches":[{"nom":"CAC 40","variation":0.83,"note":"L'indice des 40 grandes entreprises françaises finit à 8 218 points, porté par STMicroelectronics (+3,2 %) ; Renault (−3 %) recule après des ventes en baisse en novembre."},{"nom":"S&P 500","variation":0.83,"note":"Les 500 grandes entreprises américaines rebondissent après un mois de novembre difficile, autour de 7 405 points."},{"nom":"Nasdaq","variation":1.31,"note":"L'indice riche en valeurs tech mène la hausse grâce aux puces et à l'IA (Dell +7,5 % sur la demande de serveurs)."},{"nom":"Pétrole (Brent)","variation":4.9,"note":"Le baril grimpe vers 94,8 $ à cause de l'aggravation du conflit entre les Houthis du Yémen et une coalition menée par l'Arabie saoudite."},{"nom":"Euro/dollar","variation":-0.2,"note":"1 € vaut environ 1,0865 $ : le dollar reste solide avant une possible hausse des taux américains."}],"recap_semaine":[],"actus_eco":[{"titre":"L'inflation ralentit en zone euro","texte":"Selon une première estimation d'Eurostat, la hausse des prix dans les pays de l'euro est tombée à 3,7 % sur un an en novembre, contre 4 % en octobre.","pourquoi":"Moins d'inflation, c'est moins de pression sur la Banque centrale européenne pour garder des taux d'intérêt élevés, donc des crédits potentiellement moins chers."},{"titre":"Le patron de Nvidia face au Congrès américain","texte":"Jensen Huang a commencé mardi des auditions devant des élus qui soupçonnent que des puces Nvidia ont été revendues à la Chine via une société de Singapour ; il dit ne pas croire avoir divulgué de secrets. D'autres auditions suivent mercredi et jeudi.","pourquoi":"Nvidia est l'une des plus grosses entreprises en Bourse : toute sanction pourrait secouer l'ensemble des valeurs tech."},{"titre":"Économie américaine solide, la Fed pourrait monter ses taux","texte":"L'indice ISM de l'industrie est ressorti à 55,4 (au-dessus de 50 = activité en hausse) et les offres d'emploi ont atteint environ 7,74 millions, un plus haut depuis mai 2024. Les marchés parient sur une hausse des taux de la Fed le 9 décembre.","pourquoi":"Une économie solide soutient les entreprises, mais des taux plus hauts rendent le crédit plus cher et peuvent freiner la Bourse."}],"mot":{"terme":"Brent","definition":"C'est le nom d'un pétrole extrait en mer du Nord, dont le prix sert de référence mondiale pour le baril (159 litres). Quand on dit « le pétrole monte », on parle souvent du prix du Brent.","exemple":"Mardi, le Brent a bondi de 4,9 % à environ 94,8 $ le baril à cause des tensions au Moyen-Orient, ce qui peut finir par se voir à la pompe."},"actu":["🇫🇷 France : condamné en appel à 5 ans de prison dans l'affaire du financement libyen, Nicolas Sarkozy annonce un pourvoi en cassation (dernier recours en justice).","🌍 Monde : l'Estonie ferme tous ses points de passage avec la Russie depuis le 1er décembre, après une tentative de sabotage présumée visant un fabricant de drones.","💻 Tech : Google suspend un projet de centre de données pour l'IA en Belgique, à cause d'un litige sur le permis.","⚽ Sport : en Coupe d'Allemagne, le Bayern Munich écrase le Hertha Berlin 6-1."],"a_surveiller":["14h15 : les créations d'emplois dans le privé aux États-Unis (enquête ADP), avant-goût des chiffres officiels de vendredi.","Suite des auditions de Jensen Huang (Nvidia) au Congrès américain, aujourd'hui et demain."],"sources":["https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html","https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html","https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/","https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-evening","https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012","https://georgiatoday.ge/estonia-to-close-all-border-crossings-with-russia-from-december-1-following-suspected-gru-linked-sabotage-attempt/","https://www.matchendirect.fr/resultat-foot-01-12-2026/","https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-2-decembre-2026-9d1ed3ab33c83bddf99160f74af60498"]},
-{"date":"2026-12-01","titre":"Wall Street finit novembre sur un rebond tech, Paris fait du surplace","weekend":false,"marches":[{"nom":"CAC 40","variation":-0.07,"note":"L'indice des 40 grandes entreprises françaises termine quasi stable à 8 150 points : STMicroelectronics (+3,5 %) monte, Stellantis (−4,3 %) recule."},{"nom":"S&P 500","variation":0.65,"note":"Les 500 grandes entreprises américaines finissent novembre dans le vert, mais le mois reste en baisse d'environ 2,6 %."},{"nom":"Nasdaq","variation":1.45,"note":"L'indice riche en valeurs tech est porté par les puces (Micron +6,7 %) et Alphabet (+7,3 %)."},{"nom":"Or","variation":-0.6,"note":"Vers 3 605 $ l'once ce matin, freiné par un dollar très fort."},{"nom":"Euro/dollar","variation":0.1,"note":"1 € vaut environ 1,089 $ : le dollar reste proche de son plus haut depuis 20 mois."},{"nom":"Pétrole (Brent)","variation":0.4,"note":"Vers 90,8 $ le baril ce matin, après son premier mois de baisse depuis juin."}],"recap_semaine":[],"actus_eco":[{"titre":"La tech relance Wall Street","texte":"Lundi, les fabricants de puces ont rebondi (Micron +6,7 %, Broadcom +3,8 %) et Alphabet a bondi de 7,3 % sur des informations selon lesquelles Google veut louer plus de puissance de calcul à SpaceX.","pourquoi":"Après un mois de novembre agité, les investisseurs reviennent vers les géants de l'intelligence artificielle, qui pèsent lourd dans les indices."},{"titre":"Note de la France : S&P passe en « perspective négative »","texte":"L'agence S&P Global garde la note A+ de la France mais prévient qu'elle pourrait la baisser, à cause des déficits, d'une croissance faible et des divisions politiques.","pourquoi":"Une note plus basse peut rendre l'emprunt plus cher pour l'État français, donc peser sur le budget."},{"titre":"La Fed attendue sur une hausse des taux","texte":"Les marchés s'attendent à ce que la banque centrale américaine relève ses taux le 9 décembre ; le taux de l'emprunt d'État américain à 10 ans grimpe vers 4,97 %.","pourquoi":"Des taux plus élevés rendent le crédit plus cher et soutiennent le dollar, ce qui pèse souvent sur la Bourse."}],"mot":{"terme":"Indice du dollar (DXY)","definition":"C'est un indicateur qui mesure la valeur du dollar face à un panier de six grandes monnaies (euro, yen, livre…). Quand il monte, le dollar se renforce face aux autres devises.","exemple":"Ce matin, l'indice du dollar est vers 104,4, juste sous son plus haut depuis 20 mois : il a pris 2,4 % en novembre, son meilleur mois depuis juillet 2025."},"actu":["🇪🇸 Espagne : après la victoire de la droite aux législatives, Pedro Sánchez quitte la tête du Parti socialiste.","🇺🇸 Commerce : Washington propose de nouveaux droits de douane, jusqu'à 40 %, sur 14 partenaires dont la Chine, le Japon et l'UE, qui pourraient s'appliquer fin janvier.","⚖️ Monde : l'ex-président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité à la Cour pénale internationale.","💻 Tech : Nvidia tient sa conférence développeurs cette semaine, avant l'audition de son patron Jensen Huang au Sénat américain jeudi.","⚽ Sport : le Ghana remporte la Coupe du monde de football des amputés."],"a_surveiller":["Aujourd'hui aux États-Unis : l'indice ISM de l'industrie (moral des usines) et les offres d'emploi (JOLTS).","Cette semaine : audition de Jensen Huang (Nvidia) jeudi, chiffres de l'emploi américain vendredi, puis décision de la Fed le 9 décembre."],"sources":["https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-ternie-par-le-krach-aerien-d-airbus-tandis-que-le-luxe-s-illumine-32579.html","https://tradingeconomics.com/france/stock-market/news/505785","https://tradingeconomics.com/united-states/stock-market/news/505970","https://www.business-standard.com/amp/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html","https://openchronicle.org/2026/11/30/global-news-brief-key-developments-around-the-world-november-30-2026/","https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"]},
-{"date":"2026-11-30","titre":"Lundi en hausse : l'Asie rebondit, Nvidia sous pression et l'Espagne vire à droite","weekend":false,"marches":[{"nom":"CAC 40","variation":0.58,"note":"Vendredi, l'indice des 40 grandes entreprises françaises finit à 8 156 points, porté par les valeurs tech comme STMicroelectronics (+3,9 %)."},{"nom":"S&P 500","variation":1.6,"note":"Les 500 grandes entreprises américaines bouclent leur meilleure semaine depuis avril 2025, mais novembre reste en baisse d'environ 3,7 %."},{"nom":"Nasdaq","variation":2.31,"note":"L'indice riche en valeurs tech grimpe, tiré par les fabricants de puces (+4,7 % pour leur indice)."},{"nom":"Pétrole (Brent)","variation":1.1,"note":"Vers 91 $ le baril ce matin : les pays producteurs de l'OPEP+ ne se sont pas mis d'accord dimanche sur leurs quotas de production."},{"nom":"Or","variation":0.6,"note":"Vers 3 674 $ l'once ce matin après un bond de 2,9 % vendredi, mais encore en recul d'environ 5 % sur le mois."},{"nom":"Euro/dollar","variation":-0.1,"note":"1 € vaut environ 1,092 $, tout près de son plus bas depuis 20 mois : l'euro reste faible face au dollar."}],"recap_semaine":[],"actus_eco":[{"titre":"Les Bourses asiatiques repartent à la hausse","texte":"Ce matin, Tokyo prend 1,8 % et Séoul 4,7 %, et les indicateurs avancés annoncent une ouverture en hausse d'environ 0,8 % en Europe et aux États-Unis.","pourquoi":"Le mouvement d'achat de vendredi se prolonge : un bon départ possible pour la dernière séance d'un mois de novembre difficile."},{"titre":"Nvidia sous les projecteurs","texte":"Le géant des puces ouvre sa conférence développeurs aujourd'hui, alors que son patron Jensen Huang est visé par un scandale et sera auditionné jeudi par le Sénat américain. L'agence S&P menace d'abaisser la note de l'entreprise pour des questions de gouvernance.","pourquoi":"Nvidia pèse très lourd dans les indices américains : ses ennuis peuvent faire bouger toute la Bourse."},{"titre":"Pétrole : pas d'accord à l'OPEP+","texte":"Les grands pays producteurs de pétrole n'ont pas trouvé d'accord dimanche sur leurs quotas, et le baril remonte d'environ 1 %.","pourquoi":"Un pétrole plus cher se répercute sur le prix de l'essence, des billets d'avion et, plus largement, sur l'inflation."}],"mot":{"terme":"Contrats à terme (« futures »)","definition":"Un contrat à terme est un engagement à acheter ou vendre un actif (un indice boursier, du pétrole…) à un prix fixé aujourd'hui pour une date future. Comme ils s'échangent presque 24 h/24, ils servent d'indicateur de la tendance avant l'ouverture des Bourses.","exemple":"Ce matin, les contrats à terme sur le S&P 500 montent de 0,8 % : signe que Wall Street devrait ouvrir en hausse."},"actu":["🇪🇸 Espagne : la droite (PP d'Alberto Núñez Feijóo) arrive en tête des législatives et obtient la majorité absolue avec l'extrême droite de Vox.","🇨🇭 Suisse : non à la hausse de la TVA pour financer la 13e rente de retraite (AVS), oui à la limitation des feux d'artifice bruyants et à l'assouplissement des exportations d'armes.","⚖️ France : la cour d'appel de Paris rend aujourd'hui sa décision dans l'affaire du financement libyen présumé de la campagne de Nicolas Sarkozy.","🎸 Musique : mort de Mike Love, cofondateur des Beach Boys, à 85 ans.","⚽ Ligue 1 : le PSG bat Lorient 2-0 et reste leader, Marseille gagne 2-0 à Auxerre, Monaco s'impose 3-1 à Lyon."],"a_surveiller":["Aujourd'hui : dernière séance de novembre (le S&P 500 devrait prendre environ 3 % pour éviter son pire mois depuis 2008) et « Cyber Monday », la journée de promos en ligne.","Cette semaine : audition de Jensen Huang (Nvidia) jeudi au Sénat américain et chiffres de l'emploi américain vendredi."],"sources":["https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda","https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026","https://swingfolio.com/daily/us/2026-11-27/afternoon","https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790","https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/","https://lepetitjournal.com/madrid/actualites/elections-legislatives-espagne-2026-resultats-460703","https://www.blick.ch/fr/suisse/votations-suisses/votations-federales-imposition-commune-tva-materiel-de-guerre-feux-dartifice-tous-les/g1zw20r","https://www.zonebourse.com/actualite-bourse/agenda-france-international-semaine-du-30-novembre-ce7851d9de8cf426","https://www.presse-evasion.fr/article/revue-presse-29-11-2026","https://sport-minute.com/fr/football/ligue-1-2026-2027-12e-journee"]},
-{"date":"2026-11-29","titre":"Dimanche calme sur les marchés, mais l'Espagne vote et la France sous surveillance","weekend":true,"marches":[{"nom":"CAC 40","variation":2.88,"note":"Sur la semaine, l'indice des 40 grandes entreprises françaises finit à 8 156 points vendredi, tiré par les fabricants de puces."},{"nom":"S&P 500","variation":5.6,"note":"Meilleure semaine depuis avril 2025 pour les 500 grandes entreprises américaines, mais encore environ 7 % sous son record du 6 octobre."},{"nom":"Nasdaq","variation":6.7,"note":"L'indice riche en valeurs tech rebondit fort sur la semaine, tout en restant environ 13 % sous son sommet d'octobre."},{"nom":"Or","variation":null,"note":"Vers 3 635 $ l'once vendredi après un bond de 2 à 3 % : un placement « refuge » recherché quand l'inquiétude monte."},{"nom":"Bitcoin","variation":null,"note":"Autour de 61 500 $ vendredi, en recul d'environ 20 % sur le mois de novembre."}],"recap_semaine":["Gros rebond des Bourses : +2,9 % à Paris, +5,6 % pour le S&P 500 et +6,7 % pour le Nasdaq.","Les puces électroniques, très chahutées depuis l'été, ont été rachetées par les investisseurs.","Fin de semaine difficile pour la France : récession technique annoncée par l'Insee et avertissement de S&P sur sa dette."],"actus_eco":[{"titre":"La France sous « perspective négative » chez S&P","texte":"L'agence de notation S&P garde la note A+ de la France mais prévient qu'elle pourrait la baisser. Le ministre de l'Économie y voit un « signal très clair » sur le budget, dont le Sénat examine ce week-end la partie recettes.","pourquoi":"Une note plus basse peut renchérir les emprunts de l'État, donc le coût de la dette payé par les contribuables."},{"titre":"Faillite de la compagnie aérienne Norse Atlantic","texte":"La compagnie low-cost norvégienne a déposé le bilan, plombée par la flambée du prix du kérosène liée à la guerre en Iran.","pourquoi":"Le prix du carburant pèse lourd pour les compagnies aériennes : quand il grimpe, les plus fragiles tombent et les billets peuvent augmenter."},{"titre":"Black Friday : des promos Amazon contestées","texte":"Selon l'ONG Groundwork Collaborative, deux tiers des produits en promotion chez Amazon étaient au même prix ou moins chers avant ; Amazon conteste. Des salariés du groupe font aussi grève jusqu'à lundi dans plusieurs pays.","pourquoi":"Rappel utile : une « promo » n'est pas toujours une vraie baisse de prix, mieux vaut comparer avant d'acheter."}],"mot":{"terme":"Récession technique","definition":"On parle de récession technique quand la richesse produite par un pays (le PIB) recule deux trimestres de suite. C'est un signal d'alerte : l'économie ralentit au lieu de croître.","exemple":"Cette semaine, l'Insee a annoncé que la France était entrée en récession technique, une des raisons de l'avertissement de S&P."},"actu":["🇪🇸 Espagne : plus de 38,6 millions d'électeurs appelés aux urnes aujourd'hui pour des élections législatives.","🇨🇭 Suisse : votation sur quatre sujets, dont un financement de la retraite (AVS) par une hausse de la TVA et la limitation des feux d'artifice.","🇦🇺 Australie : la coalition libérale-nationale remporte les élections de l'État de Victoria, fin de 12 ans de gouvernement travailliste.","💻 Tech : 1Password signale un accès non autorisé à certaines données clients (coffres de mots de passe chiffrés non touchés).","🏉 Top 14 : Lyon bat Toulouse 35-22, Bordeaux-Bègles écrase Montpellier 40-10."],"a_surveiller":["Aujourd'hui : résultats des élections législatives en Espagne.","Cette semaine : PMI manufacturier mardi et surtout chiffres de l'emploi américain vendredi (attendus : 90 000 créations d'emplois, chômage à 4,1 %)."],"sources":["https://www.euronews.com/2026/11/28","https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/","https://www.worldinsummary.com/editions/2026-11-28/","https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-la-volatilite-des-marches-boursiers-sera-mise-a-l-epreuve-par-les-chiffres-de-l-emploi-et-les-perspectives-en-matiere-de-taux-d-interet-7bc20df4cf02a88598fc626cce23ae29","https://fr.tradingview.com/news/afp:85076312f5280:0/","https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026","https://top14.lnr.fr/calendrier-et-resultats"]},
-{"date":"2026-11-28","titre":"Folle semaine en Bourse… et carton jaune de S&P pour la France","weekend":true,"marches":[{"nom":"CAC 40","variation":2.88,"note":"Sur la semaine, finit vendredi à 8 156 points (+0,58 % sur la journée), porté par les fabricants de puces comme STMicroelectronics."},{"nom":"S&P 500","variation":5.6,"note":"Meilleure semaine depuis avril 2025 pour l'indice des 500 grandes entreprises américaines (+1,6 % vendredi)."},{"nom":"Nasdaq","variation":6.7,"note":"L'indice riche en valeurs tech rebondit fort (+2,3 % vendredi) après des jours de montagnes russes."},{"nom":"Or","variation":null,"note":"Bond d'environ 2 à 3 % vendredi, vers 3 635 $ l'once : un placement « refuge » recherché quand l'inquiétude monte."},{"nom":"Bitcoin","variation":null,"note":"Stable vers 61 500 $ vendredi, mais environ -20 % sur le mois de novembre."}],"recap_semaine":["Les Bourses ont fortement rebondi : +2,9 % à Paris, +5,6 % pour le S&P 500 et +6,7 % pour le Nasdaq.","Les puces électroniques, très chahutées depuis l'été, ont été rachetées « à bon compte » (Micron +7 %, STMicro +3,9 % vendredi).","Mauvaises nouvelles pour la France en fin de semaine : récession technique annoncée par l'Insee et avertissement de S&P sur sa dette."],"actus_eco":[{"titre":"S&P garde la note A+ de la France, mais la menace","texte":"Vendredi soir, l'agence S&P a maintenu sa note mais l'a assortie d'une « perspective négative » : une baisse est possible dans les prochains mois. En cause : une dette qui grossit, une croissance faible et l'instabilité politique.","pourquoi":"Une note plus basse peut faire monter les taux d'intérêt que l'État paie pour emprunter, donc le coût de la dette pour tous."},{"titre":"La France entre en récession technique","texte":"Selon l'Insee, l'économie française a reculé deux trimestres d'affilée : c'est la définition d'une « récession technique ». Le ministre Roland Lescure appelle à un budget 2027 limitant le déficit à 5 % du PIB.","pourquoi":"Moins d'activité signifie souvent moins d'embauches et moins de recettes fiscales pour l'État."},{"titre":"Thales veut racheter Lumibird","texte":"Le groupe de défense lance une OPA (offre de rachat de toutes les actions) sur le spécialiste des lasers, à 30,10 € par action. L'action Lumibird a bondi de 18 % vendredi.","pourquoi":"Les rachats montrent que la défense européenne investit pour grandir, un secteur très suivi en Bourse."}],"mot":{"terme":"Note souveraine","definition":"C'est la « note de confiance » qu'une agence (S&P, Moody's, Fitch) donne à un pays, de AAA (le meilleur) à D (défaut de paiement). Elle est accompagnée d'une « perspective » (stable, positive ou négative) qui indique la direction probable de la prochaine décision.","exemple":"Vendredi, S&P a laissé la France à A+ mais avec une perspective négative : c'est un avertissement avant une possible baisse."},"actu":["🇫🇷 France : marches contre les violences sexistes et sexuelles ce samedi à 14h, à Paris (Panthéon–place d'Italie et République–Nation) et dans d'autres villes.","🌍 Monde : l'alliance vaccinale Gavi récupère 214 millions de dollars pour acheter le vaccin contre le paludisme ; au Royaume-Uni, une cyberattaque a mis hors ligne des services du ministère des Retraites.","💻 Tech : des puces Nvidia Blackwell auraient été introduites en contrebande en Chine ; le patron Jensen Huang doit témoigner devant le Congrès américain le 3 décembre.","🏉 Sport : rugby, l'Italie bat les Fidji 23-21 et l'Irlande domine l'Australie 38-14 vendredi."],"a_surveiller":["Lundi 30 novembre : début des négociations commerciales annuelles entre supermarchés et industriels (elles influencent les prix en rayon).","Mardi 1er décembre : indice PMI de l'industrie (baromètre de l'activité des usines) pour novembre."],"sources":["https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html","https://www.moneyvox.fr/bourse/actualites/111472/0-58-pour-le-cac-40-opa-ia-le-journal-de-la-bourse-du-vendredi-27-novembre-2026","https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html","https://tedpillows.substack.com/p/crypto-and-finance-market-report-834","https://www.shango.media/france-24-apres-lentree-de-la-france-en-recession-lagence-sp-menace-de-degrader-sa-note-souveraine-12093964","https://www.cnews.fr/france/2026-11-27/dette-sp-global-maintient-le-de-la-france-mais-menace-de-degrader-la-note-court","https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868555","https://bytebrief.ai/brief/2026-11-28","https://progrugby.com/calendrier/journee-vendredi-27-novembre-2026-programme-tv-match-rugby/","https://www.sortiraparis.com/actualites/a-paris/articles/359003-manifestation-du-28-novembre-a-paris-contre-les-violences-sexistes-les-parcours","https://fr.tradingview.com/news/afp:85076312f5280:0/"]},
-{"date":"2026-11-27","titre":"Paris s'envole de 1,6 % pendant que Wall Street mange de la dinde","weekend":false,"marches":[{"nom":"CAC 40","variation":1.61,"note":"Remonte à 8 109 points : 39 des 40 valeurs montent, menées par Stellantis (+8,9 %) et Renault (+5,7 %)."},{"nom":"S&P 500","variation":null,"note":"Bourse américaine fermée jeudi pour Thanksgiving ; elle rouvre ce vendredi pour une demi-séance."},{"nom":"Nasdaq","variation":null,"note":"Fermé aussi : il reste environ 14,5 % sous son record, signe que la tech traverse une passe difficile."},{"nom":"Pétrole (Brent)","variation":1.1,"note":"Monte à 91,6 $ le baril après une frappe des Houthis (rebelles du Yémen) sur le port saoudien de Djeddah."},{"nom":"Bitcoin","variation":3.86,"note":"La cryptomonnaie poursuit son rebond, vers 60 500 $ (chiffre en cours de séance)."}],"recap_semaine":[],"actus_eco":[{"titre":"Rebond de l'automobile et des puces à Paris","texte":"Stellantis, Renault, Soitec (+7 %) et STMicroelectronics (+4,5 %) ont porté la hausse. Les analystes parlent de « rachats à bon compte » : des actions qui avaient beaucoup baissé redeviennent attractives.","pourquoi":"Le mouvement s'est fait avec peu d'échanges (Wall Street fermée) : plusieurs experts jugent la séance de vendredi comme le vrai test."},{"titre":"Nouveaux droits de douane américains en vue","texte":"Washington propose de nouvelles taxes sur les importations venant de 14 partenaires, dont la Chine, le Japon et l'Union européenne. Elles n'entreraient pas en vigueur avant février ou mars.","pourquoi":"Ces taxes renchérissent les produits échangés et pèsent sur les entreprises exportatrices, y compris européennes."},{"titre":"Nvidia sous surveillance","texte":"L'agence S&P Global Ratings a placé la note de crédit de Nvidia sous « surveillance négative », pour des questions de gouvernance. L'action a perdu 3,9 % mercredi.","pourquoi":"Nvidia est le symbole de l'IA en Bourse : ses difficultés influencent tout le secteur tech."}],"mot":{"terme":"Volume d'échanges","definition":"C'est la quantité d'actions achetées et vendues pendant une séance. Un mouvement avec beaucoup d'échanges est jugé plus solide qu'un mouvement avec peu d'échanges.","exemple":"Jeudi, le CAC 40 a pris 1,6 % mais avec des volumes réduits car Wall Street était fermée : les experts restent donc prudents sur ce rebond."},"actu":["🇫🇷 Présidentielle : Marine Le Pen promet 6 milliards d'euros d'aide aux très petites entreprises et un impôt sur les sociétés progressif.","🌍 Ukraine : Donald Trump et le chef de l'OTAN, Mark Rutte, exhortent Moscou à ne pas étendre la guerre.","💻 Tech : la Commission européenne présente son « Quantum Act » pour soutenir l'industrie quantique avec un fonds souverain.","⚽ Ligue Europa : soirée mitigée pour les clubs français, Lyon tenu en échec par Lillestrøm et Marseille malmené."],"a_surveiller":["Black Friday : Wall Street rouvre pour une demi-séance (clôture à 19 h, heure de Paris).","Le prix du pétrole, après la frappe en mer Rouge."],"sources":["https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-wall-street-celebre-thanksgiving-le-cac-40-cede-a-l-euphorie-et-termine-en-hausse-d-16-1174500.html","https://journalarta.com/en/2026/11/26/sp-500-slips-as-late-rebound-trims-pre-thanksgiving-losses/","https://hyperdash.com/news/european-stocks-rally-as-us-markets-close-for-thanksgiving-oil-jumps-on-red-sea-strike","https://abcnews.com/Business/wireStory/global-stocks-rise-tech-shares-rebound-us-closes-138462620","https://www.presse-evasion.fr/article/revue-presse-26-11-2026","https://finance.biggo.com/news/bef38756-5740-4079-8784-f2d501914c9b","https://www.france24.com/en/tv-shows/sports/20261127-lyon-held-and-marseille-pushed-in-mixed-europa-league-night-for-french-clubs"]},
-{"date":"2026-11-26","titre":"Panique sur l'IA, la Bourse de Paris résiste mieux","weekend":false,"marches":[{"nom":"CAC 40","variation":-0.75,"note":"Recule à 7 981 points, emporté par Wall Street, mais limite la casse car Paris compte peu de valeurs tech."},{"nom":"S&P 500","variation":-0.25,"note":"Les 500 grandes entreprises américaines finissent en légère baisse après une séance très agitée."},{"nom":"Nasdaq","variation":-0.62,"note":"L'indice tech a plongé jusqu'à environ -4 % en séance avant de remonter en fin de journée."},{"nom":"Dow Jones","variation":0.33,"note":"Cet indice d'entreprises « classiques » efface ses pertes et termine dans le vert, au-dessus de 50 000 points."},{"nom":"Or","variation":1.65,"note":"Le métal jaune grimpe à environ 3 620 $ l'once : les investisseurs inquiets s'y réfugient."},{"nom":"Bitcoin","variation":3.01,"note":"La cryptomonnaie rebondit vers 60 800 $."}],"recap_semaine":[],"actus_eco":[{"titre":"Nouvelle secousse sur les puces et l'IA","texte":"Nvidia a perdu près de 4 % (jusqu'à -8 % en séance) et, à Paris, STMicroelectronics (-4,7 %) et Schneider Electric (-4,2 %) ont reculé. La peur de l'IA s'est d'abord propagée en Asie (Kospi coréen -6 %).","pourquoi":"Les actions liées à l'IA pèsent très lourd en Bourse : quand elles tanguent, tout le marché vacille."},{"titre":"Inflation américaine plus forte que prévu","texte":"L'indice PCE, la mesure des prix préférée de la Fed, atteint 3,8 % sur un an en octobre, du jamais-vu depuis environ trois ans. Les marchés parient désormais presque à 100 % sur une hausse des taux de la Fed le 9 décembre.","pourquoi":"Des taux plus hauts rendent les crédits plus chers et freinent l'économie… et souvent la Bourse."},{"titre":"Washington menace de nouveaux droits de douane","texte":"Les États-Unis prévoient des taxes supplémentaires allant jusqu'à 20 % sur la Chine, l'UE et 12 autres partenaires, au plus tôt en janvier. Pour les produits européens, elles passeraient de 10 % à 15 %.","pourquoi":"Cela rendrait les produits européens plus chers aux États-Unis et pourrait pénaliser nos exportateurs."}],"mot":{"terme":"Inflation sous-jacente","definition":"C'est la hausse des prix calculée sans l'énergie ni l'alimentation, deux postes qui bougent beaucoup d'un mois à l'autre. Elle donne une idée plus stable de la tendance de fond des prix, et les banques centrales la regardent de près.","exemple":"Aux États-Unis, l'inflation PCE totale est à 3,8 %, mais la version sous-jacente est à 3,3 %, au-dessus des 3,2 % attendus."},"actu":["🇫🇷 Journée de grève ce jeudi : SNCF (TGV, Intercités et TER très perturbés jeudi et vendredi), universités et rassemblements de policiers.","🌍 Ukraine : des drones ukrainiens ont frappé deux raffineries russes de Rosneft dans la région de Samara ; Moscou promet des représailles.","💻 Tech : à Paris, Bureau Veritas bondit de 6,6 % sur des rumeurs de rachat (démenties) et Rémy Cointreau de 13 % après ses résultats.","⚽ Ligue des champions : Lille renverse le Bayern Munich (2-1), le PSG accroché par la Roma (2-2)."],"a_surveiller":["Wall Street est fermée pour Thanksgiving : peu d'échanges attendus en Europe aujourd'hui.","Indice de confiance des consommateurs allemands (GfK) ce matin."],"sources":["https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-baisse-entrainee-par-le-decrochage-de-wall-street-433969c54c4595bb9b96daa1793758d6","https://www.moneyvox.fr/bourse/actualites/111425/le-nasdaq-plonge-le-cac-40-limite-la-casse-les-infos-bourse-du-mercredi-25-novembre-2026","https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html","https://mavigilance.fr/jour/2026-11-26","https://www.agoravox.fr/actualites/international/article/point-sur-l-actualite-273996","https://www.kickfootball.fr/ligue-des-champions/ligue-des-champions-lille-renverse-le-bayern-le-psg-freine-liverpool-et-le-barca-assurent-204238"]},
-{"date":"2026-11-25","titre":"L'IA prend une pause, Sanofi s'offre un géant américain","weekend":false,"marches":[{"nom":"CAC 40","variation":-0.05,"note":"Quasi stable : la forte hausse de Sanofi a compensé la chute des valeurs tech comme STMicroelectronics (-10 %)."},{"nom":"S&P 500","variation":-0.5,"note":"Les 500 grandes entreprises américaines reculent, tirées vers le bas par la tech."},{"nom":"Nasdaq","variation":-1.48,"note":"L'indice des valeurs tech rend une partie de son bond de lundi (+6,5 %) : les investisseurs encaissent leurs gains sur l'IA."},{"nom":"Dow Jones","variation":0.85,"note":"À l'inverse, cet indice de grandes entreprises « classiques » termine au-dessus de 50 000 points."},{"nom":"Pétrole","variation":null,"note":"Le baril passe sous 90 $, son plus bas niveau depuis trois mois."},{"nom":"Bitcoin","variation":null,"note":"La cryptomonnaie repasse sous la barre des 60 000 $."}],"recap_semaine":[],"actus_eco":[{"titre":"Sanofi s'offre l'américain Insmed","texte":"Le laboratoire français met plus de 30 milliards d'euros sur la table pour racheter ce spécialiste des maladies respiratoires, son plus gros achat depuis 2011. Son action a bondi d'environ 9 % mardi.","pourquoi":"Son médicament vedette, le Dupixent (près de 40 % de ses ventes), perdra ses brevets à partir de 2031 : Sanofi doit trouver de nouveaux relais de croissance."},{"titre":"Coup de froid sur les puces et l'IA","texte":"Après une envolée lundi, les fabricants de puces ont chuté mardi (Nvidia, AMD, Micron…). Les investisseurs se sont tournés vers des secteurs jugés plus sûrs, comme la santé.","pourquoi":"Ça montre que l'enthousiasme pour l'IA reste fragile : la Bourse s'inquiète du prix élevé de ces actions et des énormes dépenses du secteur."},{"titre":"Choose France : 42,5 milliards d'investissements","texte":"Emmanuel Macron a annoncé 42,5 milliards d'euros de nouveaux investissements industriels en France, dans le cadre du sommet Choose France.","pourquoi":"Ces projets peuvent créer des usines et des emplois sur le territoire."}],"mot":{"terme":"Prise de bénéfices","definition":"C'est quand des investisseurs vendent une action qui a beaucoup monté pour empocher leur gain. Ces ventes en masse font souvent baisser le cours, même sans mauvaise nouvelle.","exemple":"Mardi, après +6,5 % lundi pour le Nasdaq, beaucoup ont vendu leurs actions tech pour sécuriser leurs gains : l'indice a reculé de 1,5 %."},"actu":["🇫🇷 Trains de nuit : l'État renonce aux 180 voitures-couchettes neuves et fera rénover les anciennes, pas avant 2032.","🌍 Climat : la COP31 se termine sans accord, les pays restant divisés sur les énergies fossiles.","🇪🇺 L'UE et l'Indonésie signent des accords commerciaux après dix ans de négociations.","💻 Tech : Huawei reconnu coupable par un jury fédéral américain sur 10 des 12 chefs d'accusation.","⛈️ Météo : 18 départements du Sud-Ouest et la Corse menacés par des orages ce mercredi."],"a_surveiller":["États-Unis : chiffres de l'inflation (indice PCE d'octobre) et de la croissance (PIB révisé du 3e trimestre), suivis de près par la Fed.","Wall Street sera fermée demain jeudi pour Thanksgiving."],"sources":["https://www.kotakneo.com/news/global-markets/wall-street-falls-as-ai-selloff-hits-nasdaq-and-sp-500-while-dow-jones-rises-423-points/","https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-24-221148355.html","https://rekto.substack.com/p/mercredi-25-novembre-2026","https://www.leconseilpatrimoine.fr/la-matinale/la-matinale-2026-11-25/","https://www.planet.fr/meteo-18-departements-sont-menaces-par-des-orages-ce-mercredi-25-novembre-2026.3000519.817025.html"]},
-{"date":"2026-11-24","titre":"Le retour de Jensen Huang chez Nvidia fait s'envoler Wall Street : +6,5 % pour le Nasdaq","weekend":false,"marches":[{"nom":"CAC 40","variation":1.48,"note":"Paris finit à 8 044,84 points et repasse au-dessus des 8 000, porté par STMicro (+9 %) et Schneider (+4,2 %)."},{"nom":"S&P 500","variation":4.73,"note":"Grosse remontée à 7 237 points après sept baisses d'affilée qui l'avaient fait passer plus de 10 % sous son record."},{"nom":"Nasdaq","variation":6.51,"note":"Les valeurs tech bondissent, emmenées par Nvidia (+31,6 %), sa plus forte hausse en plus de 20 ans."},{"nom":"Euro/dollar","variation":-0.7,"note":"L'euro recule à 1,0895 $ : le dollar est proche de son plus haut depuis 20 mois."},{"nom":"Pétrole (Brent)","variation":-3.7,"note":"Le baril tombe à 90,94 $ : les marchés craignent trop d'offre malgré les tensions au Moyen-Orient."}],"recap_semaine":[],"actus_eco":[{"titre":"Nvidia rappelle son patron","texte":"Le conseil d'administration de Nvidia a rétabli Jensen Huang comme directeur général, avec effet immédiat, quelques jours après sa démission liée à un scandale. Son départ avait fait perdre au titre près de 28 % entre le 12 et le 20 novembre.","pourquoi":"Nvidia est le géant des puces pour l'IA : quand il tousse, toute la Bourse s'enrhume, et quand il rebondit, il entraîne tout le monde."},{"titre":"L'économie française à la traîne","texte":"L'indice PMI de novembre, qui mesure l'activité des entreprises, recule à 46,2 en France, alors qu'il grimpe à 55 en Allemagne (plus haut depuis mars 2022) et à 51,7 pour la zone euro.","pourquoi":"Sous 50, l'activité se contracte : la France ralentit pendant que ses voisins accélèrent."},{"titre":"Les taux français se détendent","texte":"Le taux d'emprunt de la France à 10 ans a baissé à 4,78 %, après des informations selon lesquelles Emmanuel Macron réfléchirait à inscrire une « règle d'or budgétaire » (limiter les déficits) dans la Constitution.","pourquoi":"Un taux plus bas veut dire que l'État paie moins cher pour emprunter, ce qui rassure sur les finances publiques."}],"mot":{"terme":"Indice PMI","definition":"Le PMI est une note mensuelle obtenue en interrogeant les directeurs d'achat des entreprises sur leur activité. Au-dessus de 50, l'activité progresse ; en dessous, elle recule.","exemple":"En novembre, le PMI français est à 46,2 (activité en recul) alors que celui de l'Allemagne monte à 55 (activité en hausse)."},"actu":["🇫🇷 France : le Sénat veut porter à 15 000 € (au lieu de 750 €) l'amende pour fraude aux titres-restaurant.","🏦 Banques : BNP Paribas et LCL augmentent leurs frais dès janvier 2027 (+50 % sur l'offre Essentiel de LCL).","🌍 Monde : Donald Trump a salué le retour de Jensen Huang à la tête de Nvidia.","💻 Tech : Amazon lance « Amazon Family » en France, un abonnement Prime à 6,99 € pour deux adultes du même foyer.","⚽ Sport : la Ligue des champions reprend cette semaine, avec PSG – AS Rome mercredi 25 novembre."],"a_surveiller":["10h : climat des affaires Ifo en Allemagne (le moral des entreprises allemandes).","16h : confiance des consommateurs aux États-Unis (Conference Board)."],"sources":["https://www.boursorama.com/bourse/actualites/wall-street-termine-en-forte-hausse-apres-le-retour-de-jensen-huang-chez-nvidia-11b1920cb69b54d55fa3cfc4500c3f05","https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213053319.html","https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-propulse-par-wall-street-et-donc-par-l-ahurissant-comeback-de-jensen-huang-chez-nvidia-le-cac-40-termine-en-hausse-d-15-et-repasse-au-dessus-des-8000-points-1174281.html","https://www.boursorama.com/bourse/actualites/l-europe-se-redresse-l-economie-francaise-s-enfonce-007ca2dfb2016d16b6584accf57e811d","https://www.boursedirect.fr/fr/actualites/categorie/analyse-de-la-tendance-des-marches/agenda-macro-zonebourse-semaine-du-23-au-27-novembre-2026-zone-bourse-2bc061e0c46165f3ae2893f0c9ae5366af9a5cfe","https://rekto.substack.com/p/mardi-24-novembre-2026","https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/357186-psg-vs-as-roma-on-november-25-2026-kickoff-time-tv-channel-and-streaming-in-france-and-abroad"]},
-{"date":"2026-11-23","titre":"Après le krach de vendredi, Wall Street prépare un rebond… mais l'Asie plonge encore","weekend":false,"marches":[{"nom":"CAC 40","variation":-1.89,"note":"Vendredi, Paris a fini à 7 927,75 points, sous les 8 000 : cinquième baisse d'affilée."},{"nom":"S&P 500","variation":-3.7,"note":"Septième baisse de suite (6 910 points) : l'indice est maintenant plus de 10 % sous son record du 6 octobre."},{"nom":"Nasdaq","variation":-5.28,"note":"Grosse chute des valeurs tech, Nvidia en tête (-14 %) : l'indice efface tous ses gains de 2026."},{"nom":"Or","variation":-2.41,"note":"Vers 3 538 $ l'once, au plus bas depuis plus d'un an : certains vendent même l'or pour couvrir leurs pertes."},{"nom":"Bitcoin","variation":-4.86,"note":"Retombé vers 58 900 $, sous la barre symbolique des 60 000 $."},{"nom":"Pétrole (Brent)","variation":-0.5,"note":"Autour de 92 $ le baril ce matin, soutenu par les tensions autour de l'Iran."}],"recap_semaine":[],"actus_eco":[{"titre":"Rebond attendu à Wall Street","texte":"Ce matin, les contrats à terme sur le S&P 500 gagnent environ 1,9 % et ceux sur le Nasdaq près de 3 %, signe que les investisseurs s'attendent à une reprise à l'ouverture.","pourquoi":"Après une semaine aussi violente, un rebond est fréquent, mais il ne veut pas dire que la tempête est finie."},{"titre":"La Corée du Sud dégringole","texte":"La Bourse de Séoul (Kospi) a chuté jusqu'à -5,8 % lundi, plombée par Samsung (-5,5 %) et SK Hynix (-4,9 %), deux géants des puces mémoire. Le gouvernement a réuni une cellule d'urgence et prépare un fonds de soutien, comme en 2008.","pourquoi":"Ces entreprises vendent beaucoup de puces pour l'IA : leur chute montre que la peur d'une bulle de l'IA touche toute la planète."},{"titre":"Les investisseurs ont peur","texte":"Le VIX, qui mesure la nervosité des marchés, est monté vers 36 vendredi, son plus haut depuis avril 2025. Côté Fed, une gouverneure juge les taux encore pas assez élevés, alors que le ministre des Finances Scott Bessent met en garde contre un excès de rigueur.","pourquoi":"Des taux plus hauts rendent le crédit plus cher et pèsent sur les actions : chaque signal de la Fed compte en ce moment."}],"mot":{"terme":"VIX (« indice de la peur »)","definition":"Le VIX mesure à quel point les investisseurs s'attendent à de grosses secousses sur le S&P 500 dans les 30 prochains jours. Autour de 15, le marché est calme ; au-delà de 30, il est très nerveux.","exemple":"Vendredi, avec la chute de Nvidia, le VIX a bondi d'environ 26 % pour atteindre près de 36."},"actu":["🇫🇷 France : Emmanuel Macron envisagerait de réunir le Congrès à Versailles en janvier pour inscrire une « règle d'or » budgétaire (retour à l'équilibre des comptes en 3 ans) dans la Constitution.","🌧️ Météo : vigilance orange dans l'Ain, le Jura, le Pas-de-Calais et en Corse (rafales jusqu'à 170 km/h au Cap Corse), fin de l'épisode prévue ce lundi matin.","🌍 Monde : la COP31 sur le climat, en Turquie, s'est terminée sur un échec après 44 heures de prolongations ; l'UE a rejeté un texte final qui ne mentionnait pas les énergies fossiles.","💻 Tech : en Corée du Sud, le ministre de l'Éducation a démissionné après un scandale de triche à l'aide de l'IA, quelques jours avant le grand examen d'entrée à l'université.","🏇 Sport : victoire qualifiée d'historique pour le cheval français Erdenali au Japon, et la jument Inmarosa qualifiée pour le Prix d'Amérique."],"a_surveiller":["Aujourd'hui : indicateurs d'activité (PMI) en zone euro, au Royaume-Uni et aux États-Unis (15 h 45, heure de Paris), et l'ouverture de Wall Street pour confirmer ou non le rebond.","Cette semaine : inflation américaine (indice PCE) et Bourse de New York fermée jeudi pour Thanksgiving."],"sources":["https://www.siasat.com/asian-shares-mostly-fall-after-sp-500-drops-3-7-pc-3584271/","https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount","https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--23-november-2026-23112026","https://investinglive.com/news/investinglive-americas-fx-news-wrap-20-nov-stocks-get-hammered-as-nasdaq-plunges-5-28/","https://www.stl.news/us-stock-market-today-friday-nov-20-2026/","https://hdfcsky.com/news/bse-nse-sensex-november-23-2026-open-report-sensex-nifty-extend-rally-at-open-as-oil-eases-foreign-investors-keep-rotating-into-india-amid-global-ai-selloff","https://actu.orange.fr/france/les-trois-infos-a-retenir-du-dimanche-22-novembre-l-express-via-6medias-CNT000002tZ0QO.html","https://www.presse-evasion.fr/article/revue-presse-22-11-2026","https://www.titrespresse.com/30155062603/soir-europe-info"]},
-{"date":"2026-11-22","titre":"Nvidia vit sa pire semaine depuis 2008 : ce qu'il faut retenir avant lundi","weekend":true,"marches":[{"nom":"CAC 40","variation":-5.27,"note":"Cinq séances de baisse d'affilée : l'indice parisien finit la semaine à 7 927,75 points, sous la barre des 8 000."},{"nom":"S&P 500","variation":-8.6,"note":"Les 500 plus grandes entreprises américaines n'affichent plus que +0,9 % depuis le 1er janvier."},{"nom":"Nasdaq","variation":-10.0,"note":"L'indice riche en valeurs tech est désormais en baisse de 2,7 % sur l'année 2026."},{"nom":"Dow Jones","variation":-8.0,"note":"Les 30 géants industriels américains ont aussi plongé : la chute ne touche pas que la tech."}],"recap_semaine":["Un mouvement de vente massif sur les actions liées à l'intelligence artificielle a fait chuter les Bourses du monde entier.","Nvidia a perdu 23 % en une semaine malgré des ventes record (115,8 milliards de dollars sur le trimestre), plombé par une enquête du gendarme boursier américain.","À Paris, les valeurs tech et industrielles ont souffert : STMicroelectronics (plus de -12 %), Worldline (plus de -15 %), Ubisoft (-23 %)."],"actus_eco":[{"titre":"Nvidia dans la tourmente","texte":"Le géant des puces pour l'IA est sans patron depuis le départ de Jensen Huang le 12 novembre (sa directrice financière Colette Kress assure l'intérim) et selon Reuters, la SEC examine d'éventuels problèmes comptables. L'action vaut 48 % de moins que son record du 6 octobre.","pourquoi":"Une enquête ne prouve aucune faute, mais Nvidia pèse tellement lourd en Bourse que ses déboires entraînent tout le marché."},{"titre":"Paris efface ses gains","texte":"Le CAC 40 a signé sa deuxième pire semaine de l'année, avec -1,89 % rien que vendredi.","pourquoi":"Même les entreprises européennes sont touchées quand les investisseurs fuient la tech américaine."},{"titre":"Les taux longs américains restent élevés","texte":"Le taux d'emprunt de l'État américain à 10 ans tourne autour de 4,9 %, et la Fed évoque de possibles nouvelles hausses de taux.","pourquoi":"Quand on peut obtenir près de 5 % sans risque en prêtant à l'État, les actions deviennent moins attirantes."}],"mot":{"terme":"Capitalisation boursière","definition":"C'est la valeur totale d'une entreprise en Bourse : le prix d'une action multiplié par le nombre d'actions existantes. Elle monte et descend chaque jour avec le cours de l'action.","exemple":"Après sa chute de la semaine, Nvidia est passée derrière Alphabet (Google) dans le classement des entreprises qui valent le plus cher en Bourse."},"actu":["🇫🇷 France : 6e samedi de mobilisation des Gilets jaunes, avec 21 500 manifestants à Paris selon la préfecture, 144 interpellations dans le pays et 9 policiers blessés à Bordeaux.","🌍 Monde : frappe russe sur Kryvyï Rih, ville natale de Zelensky, qui qualifie Poutine de « tueur » ; au Mexique, flambée de violences après une arrestation dans le milieu du narcotrafic.","💻 Tech : un chercheur d'Anthropic affirme qu'une IA l'a aidé à démontrer l'hypothèse de Riemann, l'un des plus célèbres problèmes de maths non résolus (affirmation encore à vérifier par les mathématiciens).","🏉 Sport : le XV de France a écrasé l'Argentine 45-17 au Stade de France, avec un doublé de Kalvin Gourgues, et affrontera l'Afrique du Sud pour le titre du Nations Championship."],"a_surveiller":["Bourses fermées aujourd'hui : rendez-vous lundi pour voir si la chute continue ou si les marchés rebondissent.","Cette semaine : Bourse de New York fermée jeudi pour Thanksgiving, et chiffres de l'inflation américaine attendus."],"sources":["https://www.abcbourse.com/marches/le-cac-40-chute-de-plus-de-5-et-signe-sa-deuxieme-pire-semaine-de-l-annee_706467","https://www.economiematin.fr/cac40-cloture-20-novembre-2026-baisse-527-0733","https://www.stl.news/u-s-stock-market-weekly-update-ending-nov-20-2026/","https://au.investing.com/news/stock-market-news/nvidia-shares-fall-115-as-report-of-sec-accounting-probe-adds-to-pressure-4787315","https://www.theweek.in/news/biz-tech/2026/11/21/nvidia-shares-plunge-ai-rally-unravels.html","https://fr.headtopics.com/news/france-6e-journee-gilets-jaunes-144-interpellations-et-90064606","https://fr.euronews.com/video/2026/11/21/linfo-du-jour-21-novembre-2026-soir","https://www.vavel.com/en/rugby/2026/11/21/1280151-france-vs-argentina-live-score-updates-rugby-nations-championship.html"]},
-{"date":"2026-11-21","titre":"Semaine noire en Bourse : la bulle de l'IA fait trembler les marchés","weekend":true,"marches":[{"nom":"CAC 40","variation":null,"note":"Plus de 5 % de baisse sur la semaine (dont -1,89 % vendredi) : l'indice parisien repasse sous 8 000 points, sa 2e pire semaine de l'année."},{"nom":"S&P 500","variation":-8.6,"note":"Les 500 grandes entreprises américaines ont perdu 3,7 % rien que vendredi et entrent en « correction »."},{"nom":"Nasdaq","variation":-10.0,"note":"L'indice des valeurs tech a chuté de 5,3 % vendredi et efface tous ses gains de 2026."},{"nom":"Bitcoin","variation":null,"note":"Autour de 59 000 $, il enchaîne une 7e semaine de baisse d'affilée, du jamais vu depuis 2022."}],"recap_semaine":["Les actions liées à l'intelligence artificielle se sont effondrées : les investisseurs doutent que les énormes dépenses dans les centres de données soient rentables.","Nvidia, le géant des puces pour l'IA, a perdu 14 % vendredi malgré de bons résultats, visé selon la presse par une enquête du gendarme boursier américain (SEC) sur ses comptes.","Anthropic, entré en Bourse le 18 novembre à 83 $, a reculé de 8,5 % vendredi à 88,91 $, mais reste au-dessus de son prix d'introduction."],"actus_eco":[{"titre":"Le « krach de l'IA » touche le monde entier","texte":"Les fabricants de puces ont plongé vendredi (Micron, AMD, Broadcom autour de -12 à -14 %), entraînant les Bourses d'Asie et d'Europe ; à Paris, STMicroelectronics a perdu plus de 12 % sur la semaine.","pourquoi":"Quand un secteur qui a porté toute la hausse se retourne, c'est tout le marché qui baisse avec lui, y compris l'épargne placée en fonds indiciels."},{"titre":"Ubisoft s'effondre de 23 %","texte":"L'éditeur français de jeux vidéo est tombé à 3,20 € : il prévoit des ventes bien plus faibles que prévu pour les fêtes, face à la sortie de GTA VI le 19 novembre.","pourquoi":"L'action a perdu plus de 96 % depuis 2018 et l'entreprise doit rembourser 675 M€ de dettes fin 2027 : sa situation reste fragile."},{"titre":"La Fed tentée de remonter ses taux","texte":"Selon le compte rendu de sa dernière réunion, presque tous les membres de la banque centrale américaine jugent de nouvelles hausses de taux probables.","pourquoi":"Des taux plus élevés rendent le crédit plus cher et pèsent sur les actions, surtout les valeurs tech."}],"mot":{"terme":"Correction","definition":"On parle de correction quand un indice boursier recule d'au moins 10 % par rapport à son dernier record. C'est plus qu'un simple coup de mou, mais moins grave qu'un « marché baissier » (baisse de 20 % ou plus).","exemple":"Vendredi, le S&P 500 et le Dow Jones ont fini environ 11 % sous leurs records : ils sont officiellement « en correction »."},"actu":["🇫🇷 France : « Acte VI » des Gilets jaunes ce samedi, avec les syndicats et organisations de jeunesse, pour les salaires, le logement et les prix de l'énergie ; à Paris, départ 14 h place de la République vers Nation.","🌍 Monde : l'Iran écarte le mémorandum d'Islamabad mais se dit ouvert à de nouvelles discussions avec Washington ; Trump juge les conditions iraniennes inacceptables.","🌎 Pérou : un séisme de magnitude 6,7 a frappé le centre du pays vendredi soir, faisant des dégâts matériels.","🚗 Tech/auto : la justice néerlandaise interdit la vente dans l'UE du SUV BYD Ti7, accusé de copier le design du Defender de Jaguar Land Rover.","🏉 Sport : France-Argentine ce samedi en rugby (Nations Championship), avec aussi Angleterre-Nouvelle-Zélande et Irlande-Afrique du Sud."],"a_surveiller":["Les manifestations dans toute la France et dans six autres pays européens ce samedi.","Semaine prochaine : Bourse de New York fermée jeudi (Thanksgiving) et chiffres de l'inflation américaine attendus."],"sources":["https://www.moneyvox.fr/bourse/actualites/111354/cac-40-en-baisse-de-pres-de-2-krach-de-ia-ubisoft-le-journal-de-la-bourse-du-vendredi-20-novembre-2026","https://www.abcbourse.com/marches/le-cac-40-chute-de-plus-de-5-et-signe-sa-deuxieme-pire-semaine-de-l-annee_706467","https://finchannel.com/nasdaq-falls-5-3-as-sp-500-and-dow-enter-corrections/142573/american-business-trends/stock-prices/2026/11/","https://stocktwits.com/news-articles/markets/equity/nasdaq-100-ends-worst-week-since-2020-s-and-p-500-in-correction-territory-as-ai-rout-sours-sentiment-ant-nvda-ttwo-zs-crwd-in-focus/cNbm3xQR91W","https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026","https://www.sortiraparis.com/en/news/in-paris/articles/358378-yellow-vests-what-to-expect-in-paris-on-november-21-act-vi","https://libnanews.com/lessentiel-en-5-minutes-21-novembre-2026-8-h/","https://www.rugbypass.com/fr/fixtures/2026-11-20/"]},
-{"date":"2026-11-20","titre":"Wall Street chute pour la 6e séance d'affilée, malgré les débuts record d'Anthropic en Bourse.","weekend":false,"marches":[{"nom":"CAC 40","variation":-0.81,"note":"Clôture à 8 081 points : Paris était dans le vert le matin, puis a basculé dans le rouge."},{"nom":"S&P 500","variation":-2.02,"note":"Sixième baisse de suite (7 176 points) : la peur de nouvelles hausses de taux fait vendre presque tous les secteurs."},{"nom":"Nasdaq","variation":-2.25,"note":"Les valeurs tech reculent fort, AMD perd 7,7 % et Nvidia 3,3 %."},{"nom":"Or","variation":-2.1,"note":"Vers 3 664 $ l'once : quand les taux montent, l'or, qui ne rapporte pas d'intérêts, attire moins."},{"nom":"Bitcoin","variation":null,"note":"Reste sous les 63 000 $, dans le sillage de la baisse des actifs risqués."}],"recap_semaine":[],"actus_eco":[{"titre":"Anthropic fait ses débuts en Bourse","texte":"Le créateur de l'assistant Claude a vendu ses actions 83 $ pièce et levé environ 81 milliards de dollars, présentée comme la plus grosse introduction en Bourse de l'histoire. Le premier cours indiqué était de 104 $.","pourquoi":"C'est un test géant de la confiance des investisseurs dans l'intelligence artificielle, mais l'enthousiasme n'a pas suffi à faire remonter Wall Street."},{"titre":"La Fed envisage de nouvelles hausses de taux","texte":"Le compte rendu de la réunion d'octobre de la banque centrale américaine montre que la plupart de ses membres envisagent d'augmenter encore les taux pour freiner l'inflation. Certains évoquent même une hausse de 0,5 point.","pourquoi":"Des taux plus hauts rendent l'emprunt plus cher et les placements sans risque plus attractifs, ce qui pèse sur les actions, surtout la tech."},{"titre":"Nvidia recule malgré des résultats record","texte":"Le géant des puces a annoncé un chiffre d'affaires record de 115,8 milliards de dollars (+103 % en un an), mais son action a perdu 3,3 %. Le départ de son patron Jensen Huang, le 12 novembre, et une enquête de la Californie inquiètent.","pourquoi":"Nvidia est un baromètre de l'IA : quand même ses bons chiffres ne rassurent pas, c'est que le marché doute."}],"mot":{"terme":"Rendement obligataire","definition":"C'est l'intérêt annuel que rapporte une obligation, c'est-à-dire un prêt fait à un État ou à une entreprise. Quand il monte, prêter devient plus rémunérateur et les actions paraissent moins intéressantes en comparaison.","exemple":"Le rendement de l'obligation américaine à 10 ans est autour de 5,07 % : prêter 1 000 $ à l'État américain rapporte environ 50 $ par an."},"actu":["🌍 Monde : la Cour internationale de justice devait rendre jeudi son arrêt sur l'accusation de génocide contre la Birmanie (Myanmar) envers les Rohingyas ; selon la presse, elle a conclu que la Birmanie avait commis un génocide.","🌍 Monde : après le sommet de l'APEC à Shenzhen avec Xi Jinping et Vladimir Poutine, Donald Trump juge difficile un accord de limitation des armes nucléaires, mais dit continuer à y travailler.","🇫🇷 France : feu vert (avec cinq réserves) du régulateur au contrat 2027-2034 d'Aéroports de Paris, qui vise jusqu'à 130 millions de passagers en 2034 ; l'action a pris 3,9 %.","💻 Tech : JPMorgan, Visa et Mastercard ont signalé une cyberattaque visant l'un de leurs prestataires.","🎾 Sport : la phase finale de la Coupe Davis se joue à Bologne du 24 au 29 novembre, sans la France, éliminée par le Canada en septembre."],"a_surveiller":["Ce matin : indices PMI « flash » de novembre (France, Allemagne, zone euro), un sondage auprès des entreprises qui donne la température de l'activité.","16 h : moral des consommateurs américains (Université du Michigan)."],"sources":["ABC Bourse (Agefi-Dow Jones)","MoneyVox","Motley Fool","Zonebourse (Reuters)","Al-Monitor (Reuters)","Reuters","Noovo (La Presse Canadienne)"]},
-{"date":"2026-11-19","titre":"Jour J pour Anthropic en Bourse, pendant que la Fed fait monter le dollar et chuter l'or.","weekend":false,"marches":[{"nom":"CAC 40","note":"Deuxième jour de baisse à 8 147 points : les bons résultats de Nvidia n'ont aidé que la tech.","variation":-0.85},{"nom":"S&P 500","note":"Cinquième baisse d'affilée, une première depuis juin : la peur de nouvelles hausses de taux pèse.","variation":-0.23},{"nom":"Nasdaq","note":"Seul grand indice américain en hausse, porté par certaines valeurs tech.","variation":0.42},{"nom":"Euro/dollar","note":"L'euro recule vers 1,098 $ : le dollar est au plus haut depuis 19 mois.","variation":-0.22},{"nom":"Or","note":"Environ 3 725 $ l'once, au plus bas depuis plus d'un an : l'or souffre quand les taux montent.","variation":-3.2},{"nom":"Bitcoin","note":"Vers 62 500 $ : la crypto continue de glisser avec la hausse du dollar.","variation":-3.3}],"recap_semaine":[],"actus_eco":[{"titre":"Anthropic fixe son prix d'entrée en Bourse à 83 $","texte":"Le créateur de l'assistant Claude vendra ses actions 83 $ pièce, au-dessus de la fourchette prévue (70 à 78 $), signe d'une forte demande. Les échanges commencent aujourd'hui sur le Nasdaq sous le code « ANT ».","pourquoi":"C'est l'une des plus grosses introductions en Bourse de l'histoire, un test de la confiance des investisseurs dans l'IA."},{"titre":"La Fed prépare de nouvelles hausses de taux","texte":"Le compte rendu de sa dernière réunion montre que presque tous ses membres jugent d'autres hausses probables pour calmer l'inflation. Le gouverneur Christopher Waller a même évoqué une hausse de 0,5 point dès décembre.","pourquoi":"Des taux plus élevés rendent le crédit plus cher et freinent souvent la Bourse, l'or et le bitcoin."},{"titre":"Nvidia cherche toujours un patron","texte":"Malgré des ventes record, l'action Nvidia a fini en baisse de près de 3 % mercredi. Son conseil d'administration aurait approché Rene Haas, patron d'Arm, pour remplacer Jensen Huang.","pourquoi":"Nvidia pèse très lourd dans les indices : l'incertitude sur sa direction inquiète tout le marché."}],"mot":{"terme":"Taux directeur","definition":"C'est le taux d'intérêt fixé par une banque centrale (la Fed aux États-Unis, la BCE en Europe). Il sert de base à tous les autres taux : quand il monte, emprunter coûte plus cher pour tout le monde.","exemple":"Si la Fed relève son taux directeur en décembre, les crédits immobiliers et les prêts aux entreprises américaines deviendront plus chers, ce qui doit freiner l'inflation."},"actu":["France/Russie : Moscou accuse Paris d'être « cobelligérant » après des révélations sur de petits groupes de militaires français en Ukraine (formation, sans troupes de combat) ; la ministre Alice Rufo juge cette réaction « absurde ».","Tech : Apple sera jugé en France pour obsolescence programmée de ses iPhone.","Logement : les députés ont voté un amendement du RN supprimant l'interdiction progressive de louer les « passoires thermiques ».","Tennis : Arthur Fils a battu Rafael Jodar au Masters de Turin, première victoire d'un Français dans ce tournoi depuis 2011."],"a_surveiller":["Premiers échanges de l'action Anthropic (ANT) sur le Nasdaq, à partir de 15h30 heure de Paris.","Résultats de Walmart et inscriptions hebdomadaires au chômage aux États-Unis."],"sources":["Boursorama (AFP, Reuters)","BFM Bourse","Zonebourse","Motley Fool","Babypips","franceinfo","RFI","Euronews","ATP Tour"]},
-{"date":"2026-11-18","titre":"Nvidia pulvérise ses records… mais la Bourse doute encore de l'IA, et la Fed prépare d'autres hausses de taux.","weekend":false,"marches":[{"nom":"CAC 40","note":"Deuxième jour de baisse (8 147 points), plombé par Alstom et Accor.","variation":-0.85},{"nom":"S&P 500","note":"Environ -0,3 % quelques minutes avant la clôture : les grandes entreprises américaines hésitent.","variation":null},{"nom":"Nasdaq","note":"Environ +0,3 % peu avant la clôture : la tech résiste, portée par l'attente de l'entrée en Bourse d'Anthropic.","variation":null},{"nom":"Pétrole (Brent)","note":"Le baril recule à 91,6 $, ce qui peut aider à calmer l'inflation.","variation":-1.7},{"nom":"Or","note":"Environ -3 % en séance : le métal précieux souffre quand on s'attend à des taux plus hauts.","variation":null},{"nom":"Bitcoin","note":"Environ -2 % en séance, vers 62 400 $ : la crypto continue de glisser.","variation":null}],"recap_semaine":[],"actus_eco":[{"titre":"Nvidia : records, mais l'action baisse","texte":"Le géant des puces pour l'IA a doublé ses ventes en un an (115,8 milliards de dollars sur le trimestre) et en prévoit 130 milliards au prochain. Pourtant, son action a perdu 2 à 3 % mercredi, car les investisseurs doutent de la rentabilité de l'IA et s'inquiètent de sa direction, sans PDG définitif depuis le départ de Jensen Huang.","pourquoi":"Nvidia sert de baromètre de l'IA : quand elle déçoit, toute la tech tremble."},{"titre":"La Fed s'attend à d'autres hausses de taux","texte":"Le compte rendu de la dernière réunion de la banque centrale américaine montre que presque tous ses membres jugent probables de nouvelles hausses de taux pour ramener l'inflation à 2 %.","pourquoi":"Des taux plus hauts rendent l'emprunt plus cher et pèsent souvent sur les actions et l'or."},{"titre":"Alstom et Accor tirent Paris vers le bas","texte":"Alstom (trains) a chuté de 7 % après une perte de 822 millions d'euros sur six mois ; Accor (hôtels) a perdu 4 % après un rachat jugé cher.","pourquoi":"Deux grands noms français en baisse suffisent à peser sur le CAC 40."}],"mot":{"terme":"Introduction en Bourse (IPO)","definition":"C'est le moment où une entreprise vend pour la première fois ses actions au public, qui peut ensuite les acheter et les revendre en Bourse. Elle lève ainsi de l'argent pour financer son développement.","exemple":"Anthropic doit faire son entrée en Bourse jeudi sur le Nasdaq, sous le code « ANT », avec un prix visé entre 70 et 78 $ par action."},"actu":["Monde : Xi Jinping accueille Donald Trump à Shenzhen pour le sommet de l'APEC ; une rencontre avec Vladimir Poutine est prévue jeudi.","France : au lendemain de la grève contre la vie chère (146 000 manifestants selon le ministère, plus de 500 000 selon la CGT), la pression syndicale reste forte.","Tech : grosses pannes chez Apple (iCloud, Apple Pay) ; la NSA américaine a aussi subi une panne de son réseau interne, sans signe de cyberattaque.","États-Unis : la démocrate Mary Peltola remporte le siège de sénatrice de l'Alaska."],"a_surveiller":["Jeudi : premiers échanges de l'action Anthropic (ANT) sur le Nasdaq, l'une des plus grosses introductions en Bourse de l'histoire.","Jeudi : résultats de Walmart et conclusions des « stress tests » de la BCE sur les grandes banques européennes."],"sources":["BFM Bourse","MoneyVox","Yahoo Finance","StockTitan","Democracy Now","Euronews"]}
+  {
+    "date": "2026-12-07",
+    "titre": "Le bitcoin rebondit, Wall Street respire avant la Fed",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": null,
+        "note": "La Bourse de Paris ouvre à 9 h ; vendredi, l'indice avait fini en léger recul (−0,2 %), à 8 347 points."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 0.2,
+        "note": "Les contrats à terme (paris sur l'ouverture) montent légèrement ce matin, après la chute de 1,5 % vendredi."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 0.5,
+        "note": "Les valeurs tech remontent un peu dans la nuit, après avoir perdu 2,6 % vendredi."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": 8.2,
+        "note": "Vers 47 500 $ ce matin : rebond sur 24 h, après une chute de près de 30 % en quatre jours."
+      },
+      {
+        "nom": "Pétrole (WTI)",
+        "variation": -0.1,
+        "note": "Le baril américain recule pour la troisième séance (vers 83 $), sur fond d'inquiétudes pour l'économie américaine."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "La Fed devrait monter ses taux mercredi… mais moins ensuite",
+        "texte": "Les entreprises américaines ont supprimé 6 000 emplois en novembre. Du coup, les investisseurs misent toujours sur une hausse de 0,25 point mercredi, mais n'attendent plus que deux hausses en 2027, contre près de quatre avant.",
+        "pourquoi": "Moins de hausses de taux, c'est un crédit moins cher à l'avenir, ce qui soutient souvent la Bourse."
+      },
+      {
+        "titre": "Nvidia rendra ses comptes en retard",
+        "texte": "Le géant des puces pour l'IA annonce qu'il publiera son rapport financier en retard, à cause de « faiblesses importantes » dans ses contrôles internes. La justice américaine dit n'avoir aucune preuve de délit, mais l'enquête continue.",
+        "pourquoi": "Nvidia pèse très lourd à Wall Street : le moindre doute sur ses comptes fait trembler tout le marché."
+      },
+      {
+        "titre": "Wall Street ouvre presque 24 h sur 24",
+        "texte": "Depuis dimanche soir, on peut échanger des actions américaines 23 heures par jour, cinq jours par semaine.",
+        "pourquoi": "Les prix réagiront aux nouvelles en pleine nuit, y compris pendant les heures d'ouverture en Europe et en Asie."
+      }
+    ],
+    "mot": {
+      "terme": "Point de base",
+      "definition": "C'est un centième de pour cent (0,01 %), utilisé pour mesurer de petites variations de taux d'intérêt. 25 points de base = 0,25 point de pourcentage.",
+      "exemple": "Vendredi, le taux d'emprunt à 10 ans des États-Unis a baissé d'environ 8 points de base, à près de 5 %, après des chiffres de l'emploi décevants."
+    },
+    "actu": [
+      "🇫🇷 Lycéens et étudiants : Sébastien Lecornu présente aujourd'hui de nouvelles mesures (bourses, places dans le supérieur), après trois mois de mobilisation.",
+      "🌍 Pakistan : une attaque contre le site minier de Reko Diq fait 8 morts, dont 3 étrangers ; l'Allemagne cherche un nouveau projet d'avion de combat après l'échec de celui mené avec la France.",
+      "🤖 Tech : OpenAI et Anthropic disent avoir trouvé des failles dans les systèmes de sécurité d'Internet, signalées aux autorités et « sans menace immédiate » ; Tidal va retirer 29 millions de chansons créées par IA.",
+      "🏎️ F1 : Max Verstappen remporte le Grand Prix d'Abou Dhabi, dernière course de la saison 2026."
+    ],
+    "a_surveiller": [
+      "Les annonces de Sébastien Lecornu pour les lycéens et étudiants, qui doivent être intégrées au budget 2027.",
+      "14 h 30 : Pablo Hernández de Cos auditionné au Parlement européen pour devenir président de la BCE (la banque centrale de la zone euro)."
+    ],
+    "sources": [
+      "https://www.swissinfo.ch/eng/us-stock-futures-edge-higher,-bitcoin-fluctuates:-markets-wrap/92497430",
+      "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-07",
+      "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-7-decembre-27326da1509857a98ecb5c5abe72dc46",
+      "https://www.sudradio.fr/societe/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees",
+      "https://www.worldinsummary.com/editions/2026-12-06/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "Bitcoin en chute libre après une fausse rumeur, la Fed s'apprête à monter ses taux",
+    "weekend": true,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 2.9,
+        "note": "Belle semaine pour les 40 grandes entreprises françaises, à 8 347 points, malgré un petit recul vendredi (−0,2 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 0.0,
+        "note": "Semaine à plat pour les 500 grandes entreprises américaines (7 297 points), après une chute de 1,5 % vendredi."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 0.2,
+        "note": "L'indice des valeurs tech termine quasi stable sur la semaine, mais a plongé de 2,4 % vendredi."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": null,
+        "note": "Passé sous 41 000 $ samedi, au plus bas depuis janvier 2024, avant de remonter vers 43 500 $ : sa pire semaine depuis 2022."
+      },
+      {
+        "nom": "Or",
+        "variation": null,
+        "note": "Vers 3 793 $ l'once vendredi (+1,6 % sur la journée) : les investisseurs inquiets cherchent un placement jugé sûr."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": null,
+        "note": "Vers 91,6 $ le baril, quasiment revenu à son niveau du début de semaine malgré les attaques de pétroliers dans le Golfe."
+      }
+    ],
+    "recap_semaine": [
+      "Paris s'en sort bien (+2,9 %) pendant que Wall Street fait du surplace.",
+      "Vendredi, l'IA refait peur : Nvidia recule de près de 8 % sur un possible retard de ses comptes.",
+      "Les cryptos s'effondrent, l'or monte : la prudence domine avant la Fed."
+    ],
+    "actus_eco": [
+      {
+        "titre": "Une fausse rumeur fait plonger le bitcoin",
+        "texte": "Une rumeur sur X affirmait qu'OpenAI aurait trouvé comment casser la protection des cryptos. OpenAI a démenti, mais le bitcoin a quand même chuté sous 41 000 $ samedi, avec plus de 3,6 milliards de dollars de paris forcés de fermer.",
+        "pourquoi": "Ça montre à quel point les cryptos réagissent fort à la peur, même sans fait confirmé."
+      },
+      {
+        "titre": "La Fed devrait remonter ses taux mercredi",
+        "texte": "La banque centrale américaine se réunit le 9 décembre et une hausse de 0,25 point (vers 4-4,25 %) est largement attendue, car l'inflation reste au-dessus de son objectif de 2 %.",
+        "pourquoi": "Des taux plus hauts rendent l'emprunt plus cher et pèsent souvent sur la Bourse."
+      },
+      {
+        "titre": "Nvidia inquiète Wall Street",
+        "texte": "Le géant des puces pour l'IA a perdu près de 8 % vendredi : selon Semafor, il pourrait retarder la publication de ses comptes trimestriels.",
+        "pourquoi": "Nvidia est un pilier de la Bourse américaine : quand il tousse, tout le marché s'enrhume."
+      }
+    ],
+    "mot": {
+      "terme": "Liquidation (forcée)",
+      "definition": "Quand un investisseur parie avec de l'argent emprunté et que le prix va dans le mauvais sens, la plateforme ferme automatiquement sa position pour se rembourser. Il perd alors sa mise, et ces ventes forcées accélèrent la chute.",
+      "exemple": "Ce week-end, plus de 3,6 milliards de dollars de paris sur les cryptos ont été liquidés en 24 heures, ce qui a amplifié la plongée du bitcoin."
+    },
+    "actu": [
+      "🇫🇷 Budget 2027 : le Sénat poursuit l'examen du texte avant son vote prévu le 9 décembre.",
+      "🌍 Golfe : nouvelles attaques de pétroliers près des Émirats et un F-16 américain abattu près d'Oman, pilote sauvé.",
+      "🤖 Tech : en Australie, une police d'écriture « Sans AI » promet de rendre les textes illisibles pour les IA.",
+      "⚽ Ligue 1 : le PSG gagne 2-0 à Toulouse ; Lens chute 0-1 à domicile contre Le Havre. En Angleterre, Chelsea écrase Liverpool 3-0."
+    ],
+    "a_surveiller": [
+      "Aujourd'hui dimanche : marchés fermés, mais le bitcoin, lui, s'échange 24h/24 — à suivre après sa chute.",
+      "Cette semaine : décision de la Fed mercredi 9 et chiffres de l'inflation américaine jeudi 10."
+    ],
+    "sources": [
+      "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178",
+      "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/",
+      "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+      "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december",
+      "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+      "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
+      "https://tradingeconomics.com/articles/12042026175734.htm",
+      "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries",
+      "https://www.timesofisrael.com/liveblog-december-05-2026/",
+      "https://www.actu-alt-plus.com/idees-solutions/budget-2027-senat-calendrier-vote-9-decembre/43576/",
+      "https://newsprisma.com/en/archive/2026-12-06/",
+      "https://www.espn.com.au/football/match/_/gameId/401876378",
+      "https://www.eurofootnews.net/foot-europeen-chelsea-corrige-liverpool-lorient-simpose-a-strasbourg-lens-chute-face-au-havre-tous-les-resultats-du-samedi-5-decembre-2026/05/12/2026/"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "titre": "Nvidia dans la tourmente, l'emploi américain recule : la semaine finit mal à Wall Street",
+    "weekend": true,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 2.35,
+        "note": "Sur la semaine, l'indice des 40 grandes entreprises françaises grimpe à 8 347 points, malgré un léger recul vendredi (−0,2 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 0.0,
+        "note": "Semaine à plat pour les 500 grandes entreprises américaines, après une chute de 1,5 % vendredi, vers 7 297 points."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 0.2,
+        "note": "L'indice tech finit la semaine quasi stable, mais a plongé de 2,4 % vendredi avec la chute de Nvidia."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": -14.0,
+        "note": "Vers 51 700 $ vendredi, au plus bas depuis août 2024, sur la peur que les codes qui protègent les cryptos soient un jour cassés."
+      },
+      {
+        "nom": "Or",
+        "variation": 5.0,
+        "note": "Bondit à environ 3 820 $ l'once : les investisseurs inquiets se réfugient dans ce placement jugé sûr."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": -4.2,
+        "note": "Recule vers 91 $ le baril sur la semaine, malgré les tensions dans le détroit d'Ormuz."
+      }
+    ],
+    "recap_semaine": [
+      "Paris gagne 2,35 % grâce à de fortes séances mardi et mercredi, quand Wall Street fait du surplace.",
+      "Les cryptos plongent (bitcoin −14 %) et l'or s'envole (+5 %) : la prudence domine.",
+      "Vendredi, l'IA refait peur : chute de Nvidia et doutes sur la croissance d'OpenAI."
+    ],
+    "actus_eco": [
+      {
+        "titre": "Nvidia chute d'environ 11 %",
+        "texte": "Le géant des puces pour l'IA a raté la date limite pour publier son rapport trimestriel auprès du gendarme boursier américain (la SEC), après avoir trouvé des failles dans ses contrôles internes. Il enquête aussi sur les liens de son patron Jensen Huang avec une femme d'affaires soupçonnée d'attaches avec le renseignement chinois.",
+        "pourquoi": "Nvidia est l'une des plus grosses entreprises au monde : quand elle tousse, tout le secteur tech et les indices boursiers trinquent."
+      },
+      {
+        "titre": "L'emploi américain recule en novembre",
+        "texte": "Les États-Unis ont perdu 6 000 emplois en novembre, alors que les économistes en attendaient 86 000 de plus. Le taux de chômage, lui, reste autour de 4 %.",
+        "pourquoi": "Un marché du travail qui ralentit peut annoncer une économie qui faiblit, et pousser la banque centrale américaine à baisser ses taux."
+      },
+      {
+        "titre": "OpenAI sous ses objectifs",
+        "texte": "Selon le Wall Street Journal, la croissance d'OpenAI (créateur de ChatGPT) est nettement inférieure à ses objectifs. À Paris, Soitec (−5 %) et STMicroelectronics (−3,5 %) ont reculé.",
+        "pourquoi": "Cela relance la question : les milliards dépensés dans l'IA rapporteront-ils assez ?"
+      }
+    ],
+    "mot": {
+      "terme": "Rapport sur l'emploi américain (« NFP »)",
+      "definition": "Publié chaque mois par le gouvernement américain, il indique combien d'emplois ont été créés ou détruits hors secteur agricole (« Non-Farm Payrolls ») et le taux de chômage. C'est l'un des chiffres les plus suivis par les marchés, car il montre la santé de la première économie mondiale.",
+      "exemple": "Vendredi, le rapport a montré 6 000 emplois perdus en novembre, contre 86 000 créations attendues."
+    },
+    "actu": [
+      "🇫🇷 Budget 2027 : le Sénat finit l'examen des dépenses le 9 décembre ; le gouvernement envisage loi spéciale, ordonnances ou 49.3 faute d'accord.",
+      "🌍 Iran : les Gardiens de la révolution affirment que trois pétroliers ont heurté des mines dans le détroit d'Ormuz (non vérifié de façon indépendante).",
+      "💻 Tech : Nvidia enquête aussi sur des soupçons de détournement de ses puces IA vers la Chine.",
+      "⚽ Ligue 1 : le PSG gagne 2-0 à Toulouse, 10e victoire de suite, et compte 9 points d'avance sur le Paris FC."
+    ],
+    "a_surveiller": [
+      "Lyon : grève dans les transports TCL pendant la Fête des Lumières (métro B à l'arrêt) ; appel des Gilets jaunes à converger vers Paris.",
+      "Lundi 7 décembre : conférence de presse du Premier ministre sur le budget."
+    ],
+    "sources": [
+      "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+      "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178",
+      "https://globicus.com/daily-markets-2026-12-04/",
+      "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html",
+      "https://cryptonews.net/news/bitcoin/33848719/",
+      "https://echosplus.com/2026/12/05/budget-2027-loi-speciale-ordonnances-ou-49-3-les-trois-scenarios-du-gouvernement/",
+      "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
+      "https://www.lestitisdupsg.fr/a-la-une/%F0%9F%93%9D13j-l1-la-passe-de-10-a-toulouse-pour-le-psg-0-2/",
+      "https://mavigilance.fr/jour/2026-12-05"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "titre": "Le bitcoin s'effondre, l'or brille : la peur des pirates du futur secoue les cryptos",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 0.08,
+        "note": "Quasi stable à 8 366 points après un bond de 1,72 % la veille ; STMicroelectronics (+5,5 %) a compensé la chute de Stellantis (−6 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 0.07,
+        "note": "Les 500 plus grandes entreprises américaines finissent à peine dans le vert, vers 7 406 points."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 0.34,
+        "note": "L'indice tech progresse, porté par les sociétés de cybersécurité comme Palo Alto Networks (+14 %)."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": -9.0,
+        "note": "Chute vers 54 300 $, plus bas depuis plus de deux ans, sur la crainte que l'IA et l'informatique quantique cassent un jour les codes qui protègent les cryptos."
+      },
+      {
+        "nom": "Or",
+        "variation": 2.36,
+        "note": "Monte à 3 766 $ l'once : les investisseurs inquiets se rabattent sur ce placement jugé sûr."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": -0.64,
+        "note": "Recule vers 94,7 $ le baril malgré les attaques de pétroliers dans le détroit d'Ormuz (chiffre en cours de séance)."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Krach du bitcoin",
+        "texte": "Le bitcoin a perdu environ 9 % jeudi, et les valeurs liées aux cryptos ont suivi (Coinbase −7 %, Strategy −12 %). En cause : la peur que l'IA et les futurs ordinateurs quantiques puissent percer les systèmes de chiffrement qui protègent les portefeuilles.",
+        "pourquoi": "Les cryptos n'ont pas de « plancher » : quand la confiance vacille, leur prix peut chuter très vite."
+      },
+      {
+        "titre": "Stellantis plonge après un avis négatif d'UBS",
+        "texte": "La banque UBS conseille désormais de vendre l'action Stellantis (Peugeot, Fiat, Jeep), qui a perdu 6 % à 3,20 €. Elle doute que le groupe gagne assez d'argent en 2027, face aux difficultés aux États-Unis et à la concurrence chinoise.",
+        "pourquoi": "Un simple avis d'une grande banque peut faire bouger fortement le cours d'une entreprise."
+      },
+      {
+        "titre": "Le dollar au plus haut depuis 21 mois",
+        "texte": "Les marchés estiment probable que la banque centrale américaine (la Fed) remonte ses taux lors de sa réunion des 8 et 9 décembre. Résultat : le dollar se renforce et l'euro tourne autour de 1,085 $, près de ses plus bas depuis 20 mois.",
+        "pourquoi": "Un euro plus faible rend les voyages et produits achetés en dollars plus chers pour nous."
+      }
+    ],
+    "mot": {
+      "terme": "Valeur refuge",
+      "definition": "Un placement vers lequel les investisseurs se tournent quand ils ont peur, parce qu'il est réputé garder sa valeur dans la tempête. L'or en est l'exemple le plus classique.",
+      "exemple": "Jeudi, pendant que le bitcoin chutait de 9 %, l'or a grimpé de 2,4 % : les investisseurs ont cherché un abri."
+    },
+    "actu": [
+      "🇫🇷 France : 2026 est l'année la plus chaude jamais enregistrée dans le pays, marquée par les canicules et les incendies.",
+      "🌍 Monde : la Russie a frappé un centre commercial à Kyiv ; les États-Unis (Marco Rubio) soutiennent un plan polonais pour abattre des missiles russes au-dessus de l'Ukraine.",
+      "💻 Tech : devant le Sénat américain, le patron de Nvidia Jensen Huang a été interrogé sur les exportations de puces d'IA vers la Chine.",
+      "⚽ Sport : le PSG jouera la finale de la Coupe intercontinentale le 16 décembre à 17 h au Qatar, diffusée sur M6."
+    ],
+    "a_surveiller": [
+      "14 h 30 : rapport sur l'emploi américain de novembre, très suivi car il peut influencer la décision de la Fed.",
+      "La semaine prochaine (8-9 décembre) : réunion de la Fed, avec une hausse de taux jugée probable par les marchés."
+    ],
+    "sources": [
+      "https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+      "https://finscans.com/fr/news/2026/12/03/les-prix-du-petrole-glissent-a-8660-et-9472-sur-fond-de",
+      "https://finscans.com/fr/news/2026/12/04/le-dollar-atteint-des-sommets-de-21-mois-alors-que-le",
+      "https://finscans.com/fr/news/2026/12/02/eurusd-glisse-a-10856-alors-que-les-paris-sur-une-hausse",
+      "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
+      "https://english.dainikjagranmpcg.com/international/global-news-today-six-mps-quit-bennett%E2%80%99s-party-trump-backs/article-48536",
+      "https://actu-alt-plus.com/le-cri-joyeux/coupe-intercontinentale-psg-2026-date-heure-chaine-finale/45770"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "titre": "Warren Buffett s'éteint, Airbus fait décoller Paris",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 1.72,
+        "note": "L'indice des 40 grandes entreprises françaises bondit vers 8 359 points, tiré par Airbus (+6,4 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -0.04,
+        "note": "Les 500 grandes entreprises américaines font du surplace à 7 401 points : la santé monte, la tech recule."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -0.45,
+        "note": "L'indice riche en tech recule à 24 689 points, plombé par les fabricants de puces (Nvidia −2,2 %)."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": 1.39,
+        "note": "Le baril monte vers 96 $ : l'Iran menace les installations pétrolières de la région et des navires sont attaqués près du détroit d'Ormuz."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": -2.09,
+        "note": "La cryptomonnaie repasse sous 60 000 $, après déjà −25 % en novembre."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Warren Buffett est mort à 96 ans",
+        "texte": "L'investisseur américain le plus célèbre, qui a bâti le conglomérat Berkshire Hathaway, s'est éteint. Il avait quitté la présidence du groupe en septembre.",
+        "pourquoi": "Sa méthode (acheter de bonnes entreprises et les garder longtemps) a inspiré des millions d'épargnants dans le monde."
+      },
+      {
+        "titre": "Airbus livre plus d'avions que prévu",
+        "texte": "L'avionneur aurait livré environ 90 appareils en novembre, contre 73 à 83 attendus par les analystes. Son action a gagné 6,4 %.",
+        "pourquoi": "Airbus est l'un des poids lourds du CAC 40 : quand il monte fort, il entraîne tout l'indice."
+      },
+      {
+        "titre": "Safran veut racheter le grec Theon",
+        "texte": "Le motoriste négocie l'achat de 70,1 % de Theon International (lunettes de vision nocturne) à 47 € par action, soit 61 % au-dessus du dernier cours. L'action Theon a bondi de plus de 40 %.",
+        "pourquoi": "Safran se renforce dans la défense, un secteur qui profite de la hausse des budgets militaires en Europe."
+      }
+    ],
+    "mot": {
+      "terme": "Prime de rachat",
+      "definition": "C'est l'écart entre le prix qu'un acheteur propose pour une entreprise cotée et son cours en Bourse juste avant. Elle sert à convaincre les actionnaires de vendre leurs actions.",
+      "exemple": "Safran propose 47 € par action Theon, soit une prime de 61 % : l'action valait environ 29 € avant l'annonce."
+    },
+    "actu": [
+      "🇫🇷 France : Sébastien Lecornu envisagerait un remaniement du gouvernement début janvier, selon plusieurs médias.",
+      "🌍 Monde : les affrontements entre l'Iran et les États-Unis s'intensifient dans le détroit d'Ormuz, passage clé du pétrole mondial.",
+      "💻 Tech : le patron de Nvidia, Jensen Huang, est entendu aujourd'hui par une commission du Sénat américain sur les exportations de puces vers la Chine.",
+      "⚽ Sport : en Liga, Barcelone bat l'Atlético de Madrid 2-1 ; le Real Madrid écrase la Real Sociedad 4-0."
+    ],
+    "a_surveiller": [
+      "L'audition de Jensen Huang (Nvidia) au Sénat américain, qui peut faire bouger les valeurs tech.",
+      "Les investisseurs se préparent au rapport sur l'emploi américain de vendredi, avant la décision de la Fed (banque centrale américaine) le 9 décembre."
+    ],
+    "sources": [
+      "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026",
+      "https://nglobenews.com/fr/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02",
+      "https://hyperdash.com/news/crude-climbs-on-mideast-tensions-as-wall-street-points-to-a-mixed-open-buffett-dies-at-96",
+      "https://www.fxempire.com/forecasts/article/dollar-yields-and-oil-rise-together-usd-jpy-161-gold-3629-and-bitcoin-below-60k-1649299",
+      "https://www.cnews.fr/monde/2026-12-02/le-milliardaire-et-celebre-investisseur-americain-warren-buffett-est-mort-lage-de",
+      "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/",
+      "https://fr.qz.com/sebastien-lecornu-prevoit-remaniement-gouvernement-janvier-ministres-120226",
+      "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+      "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/",
+      "https://www.footmercato.net/live/2026-12-02"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "titre": "Les puces font grimper Paris et Wall Street, le pétrole s'envole de 5 %",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 0.83,
+        "note": "L'indice des 40 grandes entreprises françaises finit à 8 218 points, porté par STMicroelectronics (+3,2 %) ; Renault (−3 %) recule après des ventes en baisse en novembre."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 0.83,
+        "note": "Les 500 grandes entreprises américaines rebondissent après un mois de novembre difficile, autour de 7 405 points."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 1.31,
+        "note": "L'indice riche en valeurs tech mène la hausse grâce aux puces et à l'IA (Dell +7,5 % sur la demande de serveurs)."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": 4.9,
+        "note": "Le baril grimpe vers 94,8 $ à cause de l'aggravation du conflit entre les Houthis du Yémen et une coalition menée par l'Arabie saoudite."
+      },
+      {
+        "nom": "Euro/dollar",
+        "variation": -0.2,
+        "note": "1 € vaut environ 1,0865 $ : le dollar reste solide avant une possible hausse des taux américains."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "L'inflation ralentit en zone euro",
+        "texte": "Selon une première estimation d'Eurostat, la hausse des prix dans les pays de l'euro est tombée à 3,7 % sur un an en novembre, contre 4 % en octobre.",
+        "pourquoi": "Moins d'inflation, c'est moins de pression sur la Banque centrale européenne pour garder des taux d'intérêt élevés, donc des crédits potentiellement moins chers."
+      },
+      {
+        "titre": "Le patron de Nvidia face au Congrès américain",
+        "texte": "Jensen Huang a commencé mardi des auditions devant des élus qui soupçonnent que des puces Nvidia ont été revendues à la Chine via une société de Singapour ; il dit ne pas croire avoir divulgué de secrets. D'autres auditions suivent mercredi et jeudi.",
+        "pourquoi": "Nvidia est l'une des plus grosses entreprises en Bourse : toute sanction pourrait secouer l'ensemble des valeurs tech."
+      },
+      {
+        "titre": "Économie américaine solide, la Fed pourrait monter ses taux",
+        "texte": "L'indice ISM de l'industrie est ressorti à 55,4 (au-dessus de 50 = activité en hausse) et les offres d'emploi ont atteint environ 7,74 millions, un plus haut depuis mai 2024. Les marchés parient sur une hausse des taux de la Fed le 9 décembre.",
+        "pourquoi": "Une économie solide soutient les entreprises, mais des taux plus hauts rendent le crédit plus cher et peuvent freiner la Bourse."
+      }
+    ],
+    "mot": {
+      "terme": "Brent",
+      "definition": "C'est le nom d'un pétrole extrait en mer du Nord, dont le prix sert de référence mondiale pour le baril (159 litres). Quand on dit « le pétrole monte », on parle souvent du prix du Brent.",
+      "exemple": "Mardi, le Brent a bondi de 4,9 % à environ 94,8 $ le baril à cause des tensions au Moyen-Orient, ce qui peut finir par se voir à la pompe."
+    },
+    "actu": [
+      "🇫🇷 France : condamné en appel à 5 ans de prison dans l'affaire du financement libyen, Nicolas Sarkozy annonce un pourvoi en cassation (dernier recours en justice).",
+      "🌍 Monde : l'Estonie ferme tous ses points de passage avec la Russie depuis le 1er décembre, après une tentative de sabotage présumée visant un fabricant de drones.",
+      "💻 Tech : Google suspend un projet de centre de données pour l'IA en Belgique, à cause d'un litige sur le permis.",
+      "⚽ Sport : en Coupe d'Allemagne, le Bayern Munich écrase le Hertha Berlin 6-1."
+    ],
+    "a_surveiller": [
+      "14h15 : les créations d'emplois dans le privé aux États-Unis (enquête ADP), avant-goût des chiffres officiels de vendredi.",
+      "Suite des auditions de Jensen Huang (Nvidia) au Congrès américain, aujourd'hui et demain."
+    ],
+    "sources": [
+      "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html",
+      "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+      "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-evening",
+      "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+      "https://georgiatoday.ge/estonia-to-close-all-border-crossings-with-russia-from-december-1-following-suspected-gru-linked-sabotage-attempt/",
+      "https://www.matchendirect.fr/resultat-foot-01-12-2026/",
+      "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-2-decembre-2026-9d1ed3ab33c83bddf99160f74af60498"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "titre": "Wall Street finit novembre sur un rebond tech, Paris fait du surplace",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": -0.07,
+        "note": "L'indice des 40 grandes entreprises françaises termine quasi stable à 8 150 points : STMicroelectronics (+3,5 %) monte, Stellantis (−4,3 %) recule."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 0.65,
+        "note": "Les 500 grandes entreprises américaines finissent novembre dans le vert, mais le mois reste en baisse d'environ 2,6 %."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 1.45,
+        "note": "L'indice riche en valeurs tech est porté par les puces (Micron +6,7 %) et Alphabet (+7,3 %)."
+      },
+      {
+        "nom": "Or",
+        "variation": -0.6,
+        "note": "Vers 3 605 $ l'once ce matin, freiné par un dollar très fort."
+      },
+      {
+        "nom": "Euro/dollar",
+        "variation": 0.1,
+        "note": "1 € vaut environ 1,089 $ : le dollar reste proche de son plus haut depuis 20 mois."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": 0.4,
+        "note": "Vers 90,8 $ le baril ce matin, après son premier mois de baisse depuis juin."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "La tech relance Wall Street",
+        "texte": "Lundi, les fabricants de puces ont rebondi (Micron +6,7 %, Broadcom +3,8 %) et Alphabet a bondi de 7,3 % sur des informations selon lesquelles Google veut louer plus de puissance de calcul à SpaceX.",
+        "pourquoi": "Après un mois de novembre agité, les investisseurs reviennent vers les géants de l'intelligence artificielle, qui pèsent lourd dans les indices."
+      },
+      {
+        "titre": "Note de la France : S&P passe en « perspective négative »",
+        "texte": "L'agence S&P Global garde la note A+ de la France mais prévient qu'elle pourrait la baisser, à cause des déficits, d'une croissance faible et des divisions politiques.",
+        "pourquoi": "Une note plus basse peut rendre l'emprunt plus cher pour l'État français, donc peser sur le budget."
+      },
+      {
+        "titre": "La Fed attendue sur une hausse des taux",
+        "texte": "Les marchés s'attendent à ce que la banque centrale américaine relève ses taux le 9 décembre ; le taux de l'emprunt d'État américain à 10 ans grimpe vers 4,97 %.",
+        "pourquoi": "Des taux plus élevés rendent le crédit plus cher et soutiennent le dollar, ce qui pèse souvent sur la Bourse."
+      }
+    ],
+    "mot": {
+      "terme": "Indice du dollar (DXY)",
+      "definition": "C'est un indicateur qui mesure la valeur du dollar face à un panier de six grandes monnaies (euro, yen, livre…). Quand il monte, le dollar se renforce face aux autres devises.",
+      "exemple": "Ce matin, l'indice du dollar est vers 104,4, juste sous son plus haut depuis 20 mois : il a pris 2,4 % en novembre, son meilleur mois depuis juillet 2025."
+    },
+    "actu": [
+      "🇪🇸 Espagne : après la victoire de la droite aux législatives, Pedro Sánchez quitte la tête du Parti socialiste.",
+      "🇺🇸 Commerce : Washington propose de nouveaux droits de douane, jusqu'à 40 %, sur 14 partenaires dont la Chine, le Japon et l'UE, qui pourraient s'appliquer fin janvier.",
+      "⚖️ Monde : l'ex-président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité à la Cour pénale internationale.",
+      "💻 Tech : Nvidia tient sa conférence développeurs cette semaine, avant l'audition de son patron Jensen Huang au Sénat américain jeudi.",
+      "⚽ Sport : le Ghana remporte la Coupe du monde de football des amputés."
+    ],
+    "a_surveiller": [
+      "Aujourd'hui aux États-Unis : l'indice ISM de l'industrie (moral des usines) et les offres d'emploi (JOLTS).",
+      "Cette semaine : audition de Jensen Huang (Nvidia) jeudi, chiffres de l'emploi américain vendredi, puis décision de la Fed le 9 décembre."
+    ],
+    "sources": [
+      "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-ternie-par-le-krach-aerien-d-airbus-tandis-que-le-luxe-s-illumine-32579.html",
+      "https://tradingeconomics.com/france/stock-market/news/505785",
+      "https://tradingeconomics.com/united-states/stock-market/news/505970",
+      "https://www.business-standard.com/amp/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html",
+      "https://openchronicle.org/2026/11/30/global-news-brief-key-developments-around-the-world-november-30-2026/",
+      "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "titre": "Lundi en hausse : l'Asie rebondit, Nvidia sous pression et l'Espagne vire à droite",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 0.58,
+        "note": "Vendredi, l'indice des 40 grandes entreprises françaises finit à 8 156 points, porté par les valeurs tech comme STMicroelectronics (+3,9 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 1.6,
+        "note": "Les 500 grandes entreprises américaines bouclent leur meilleure semaine depuis avril 2025, mais novembre reste en baisse d'environ 3,7 %."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 2.31,
+        "note": "L'indice riche en valeurs tech grimpe, tiré par les fabricants de puces (+4,7 % pour leur indice)."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": 1.1,
+        "note": "Vers 91 $ le baril ce matin : les pays producteurs de l'OPEP+ ne se sont pas mis d'accord dimanche sur leurs quotas de production."
+      },
+      {
+        "nom": "Or",
+        "variation": 0.6,
+        "note": "Vers 3 674 $ l'once ce matin après un bond de 2,9 % vendredi, mais encore en recul d'environ 5 % sur le mois."
+      },
+      {
+        "nom": "Euro/dollar",
+        "variation": -0.1,
+        "note": "1 € vaut environ 1,092 $, tout près de son plus bas depuis 20 mois : l'euro reste faible face au dollar."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Les Bourses asiatiques repartent à la hausse",
+        "texte": "Ce matin, Tokyo prend 1,8 % et Séoul 4,7 %, et les indicateurs avancés annoncent une ouverture en hausse d'environ 0,8 % en Europe et aux États-Unis.",
+        "pourquoi": "Le mouvement d'achat de vendredi se prolonge : un bon départ possible pour la dernière séance d'un mois de novembre difficile."
+      },
+      {
+        "titre": "Nvidia sous les projecteurs",
+        "texte": "Le géant des puces ouvre sa conférence développeurs aujourd'hui, alors que son patron Jensen Huang est visé par un scandale et sera auditionné jeudi par le Sénat américain. L'agence S&P menace d'abaisser la note de l'entreprise pour des questions de gouvernance.",
+        "pourquoi": "Nvidia pèse très lourd dans les indices américains : ses ennuis peuvent faire bouger toute la Bourse."
+      },
+      {
+        "titre": "Pétrole : pas d'accord à l'OPEP+",
+        "texte": "Les grands pays producteurs de pétrole n'ont pas trouvé d'accord dimanche sur leurs quotas, et le baril remonte d'environ 1 %.",
+        "pourquoi": "Un pétrole plus cher se répercute sur le prix de l'essence, des billets d'avion et, plus largement, sur l'inflation."
+      }
+    ],
+    "mot": {
+      "terme": "Contrats à terme (« futures »)",
+      "definition": "Un contrat à terme est un engagement à acheter ou vendre un actif (un indice boursier, du pétrole…) à un prix fixé aujourd'hui pour une date future. Comme ils s'échangent presque 24 h/24, ils servent d'indicateur de la tendance avant l'ouverture des Bourses.",
+      "exemple": "Ce matin, les contrats à terme sur le S&P 500 montent de 0,8 % : signe que Wall Street devrait ouvrir en hausse."
+    },
+    "actu": [
+      "🇪🇸 Espagne : la droite (PP d'Alberto Núñez Feijóo) arrive en tête des législatives et obtient la majorité absolue avec l'extrême droite de Vox.",
+      "🇨🇭 Suisse : non à la hausse de la TVA pour financer la 13e rente de retraite (AVS), oui à la limitation des feux d'artifice bruyants et à l'assouplissement des exportations d'armes.",
+      "⚖️ France : la cour d'appel de Paris rend aujourd'hui sa décision dans l'affaire du financement libyen présumé de la campagne de Nicolas Sarkozy.",
+      "🎸 Musique : mort de Mike Love, cofondateur des Beach Boys, à 85 ans.",
+      "⚽ Ligue 1 : le PSG bat Lorient 2-0 et reste leader, Marseille gagne 2-0 à Auxerre, Monaco s'impose 3-1 à Lyon."
+    ],
+    "a_surveiller": [
+      "Aujourd'hui : dernière séance de novembre (le S&P 500 devrait prendre environ 3 % pour éviter son pire mois depuis 2008) et « Cyber Monday », la journée de promos en ligne.",
+      "Cette semaine : audition de Jensen Huang (Nvidia) jeudi au Sénat américain et chiffres de l'emploi américain vendredi."
+    ],
+    "sources": [
+      "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda",
+      "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026",
+      "https://swingfolio.com/daily/us/2026-11-27/afternoon",
+      "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790",
+      "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/",
+      "https://lepetitjournal.com/madrid/actualites/elections-legislatives-espagne-2026-resultats-460703",
+      "https://www.blick.ch/fr/suisse/votations-suisses/votations-federales-imposition-commune-tva-materiel-de-guerre-feux-dartifice-tous-les/g1zw20r",
+      "https://www.zonebourse.com/actualite-bourse/agenda-france-international-semaine-du-30-novembre-ce7851d9de8cf426",
+      "https://www.presse-evasion.fr/article/revue-presse-29-11-2026",
+      "https://sport-minute.com/fr/football/ligue-1-2026-2027-12e-journee"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "titre": "Dimanche calme sur les marchés, mais l'Espagne vote et la France sous surveillance",
+    "weekend": true,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 2.88,
+        "note": "Sur la semaine, l'indice des 40 grandes entreprises françaises finit à 8 156 points vendredi, tiré par les fabricants de puces."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 5.6,
+        "note": "Meilleure semaine depuis avril 2025 pour les 500 grandes entreprises américaines, mais encore environ 7 % sous son record du 6 octobre."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 6.7,
+        "note": "L'indice riche en valeurs tech rebondit fort sur la semaine, tout en restant environ 13 % sous son sommet d'octobre."
+      },
+      {
+        "nom": "Or",
+        "variation": null,
+        "note": "Vers 3 635 $ l'once vendredi après un bond de 2 à 3 % : un placement « refuge » recherché quand l'inquiétude monte."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": null,
+        "note": "Autour de 61 500 $ vendredi, en recul d'environ 20 % sur le mois de novembre."
+      }
+    ],
+    "recap_semaine": [
+      "Gros rebond des Bourses : +2,9 % à Paris, +5,6 % pour le S&P 500 et +6,7 % pour le Nasdaq.",
+      "Les puces électroniques, très chahutées depuis l'été, ont été rachetées par les investisseurs.",
+      "Fin de semaine difficile pour la France : récession technique annoncée par l'Insee et avertissement de S&P sur sa dette."
+    ],
+    "actus_eco": [
+      {
+        "titre": "La France sous « perspective négative » chez S&P",
+        "texte": "L'agence de notation S&P garde la note A+ de la France mais prévient qu'elle pourrait la baisser. Le ministre de l'Économie y voit un « signal très clair » sur le budget, dont le Sénat examine ce week-end la partie recettes.",
+        "pourquoi": "Une note plus basse peut renchérir les emprunts de l'État, donc le coût de la dette payé par les contribuables."
+      },
+      {
+        "titre": "Faillite de la compagnie aérienne Norse Atlantic",
+        "texte": "La compagnie low-cost norvégienne a déposé le bilan, plombée par la flambée du prix du kérosène liée à la guerre en Iran.",
+        "pourquoi": "Le prix du carburant pèse lourd pour les compagnies aériennes : quand il grimpe, les plus fragiles tombent et les billets peuvent augmenter."
+      },
+      {
+        "titre": "Black Friday : des promos Amazon contestées",
+        "texte": "Selon l'ONG Groundwork Collaborative, deux tiers des produits en promotion chez Amazon étaient au même prix ou moins chers avant ; Amazon conteste. Des salariés du groupe font aussi grève jusqu'à lundi dans plusieurs pays.",
+        "pourquoi": "Rappel utile : une « promo » n'est pas toujours une vraie baisse de prix, mieux vaut comparer avant d'acheter."
+      }
+    ],
+    "mot": {
+      "terme": "Récession technique",
+      "definition": "On parle de récession technique quand la richesse produite par un pays (le PIB) recule deux trimestres de suite. C'est un signal d'alerte : l'économie ralentit au lieu de croître.",
+      "exemple": "Cette semaine, l'Insee a annoncé que la France était entrée en récession technique, une des raisons de l'avertissement de S&P."
+    },
+    "actu": [
+      "🇪🇸 Espagne : plus de 38,6 millions d'électeurs appelés aux urnes aujourd'hui pour des élections législatives.",
+      "🇨🇭 Suisse : votation sur quatre sujets, dont un financement de la retraite (AVS) par une hausse de la TVA et la limitation des feux d'artifice.",
+      "🇦🇺 Australie : la coalition libérale-nationale remporte les élections de l'État de Victoria, fin de 12 ans de gouvernement travailliste.",
+      "💻 Tech : 1Password signale un accès non autorisé à certaines données clients (coffres de mots de passe chiffrés non touchés).",
+      "🏉 Top 14 : Lyon bat Toulouse 35-22, Bordeaux-Bègles écrase Montpellier 40-10."
+    ],
+    "a_surveiller": [
+      "Aujourd'hui : résultats des élections législatives en Espagne.",
+      "Cette semaine : PMI manufacturier mardi et surtout chiffres de l'emploi américain vendredi (attendus : 90 000 créations d'emplois, chômage à 4,1 %)."
+    ],
+    "sources": [
+      "https://www.euronews.com/2026/11/28",
+      "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/",
+      "https://www.worldinsummary.com/editions/2026-11-28/",
+      "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-la-volatilite-des-marches-boursiers-sera-mise-a-l-epreuve-par-les-chiffres-de-l-emploi-et-les-perspectives-en-matiere-de-taux-d-interet-7bc20df4cf02a88598fc626cce23ae29",
+      "https://fr.tradingview.com/news/afp:85076312f5280:0/",
+      "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026",
+      "https://top14.lnr.fr/calendrier-et-resultats"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Folle semaine en Bourse… et carton jaune de S&P pour la France",
+    "weekend": true,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 2.88,
+        "note": "Sur la semaine, finit vendredi à 8 156 points (+0,58 % sur la journée), porté par les fabricants de puces comme STMicroelectronics."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 5.6,
+        "note": "Meilleure semaine depuis avril 2025 pour l'indice des 500 grandes entreprises américaines (+1,6 % vendredi)."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 6.7,
+        "note": "L'indice riche en valeurs tech rebondit fort (+2,3 % vendredi) après des jours de montagnes russes."
+      },
+      {
+        "nom": "Or",
+        "variation": null,
+        "note": "Bond d'environ 2 à 3 % vendredi, vers 3 635 $ l'once : un placement « refuge » recherché quand l'inquiétude monte."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": null,
+        "note": "Stable vers 61 500 $ vendredi, mais environ -20 % sur le mois de novembre."
+      }
+    ],
+    "recap_semaine": [
+      "Les Bourses ont fortement rebondi : +2,9 % à Paris, +5,6 % pour le S&P 500 et +6,7 % pour le Nasdaq.",
+      "Les puces électroniques, très chahutées depuis l'été, ont été rachetées « à bon compte » (Micron +7 %, STMicro +3,9 % vendredi).",
+      "Mauvaises nouvelles pour la France en fin de semaine : récession technique annoncée par l'Insee et avertissement de S&P sur sa dette."
+    ],
+    "actus_eco": [
+      {
+        "titre": "S&P garde la note A+ de la France, mais la menace",
+        "texte": "Vendredi soir, l'agence S&P a maintenu sa note mais l'a assortie d'une « perspective négative » : une baisse est possible dans les prochains mois. En cause : une dette qui grossit, une croissance faible et l'instabilité politique.",
+        "pourquoi": "Une note plus basse peut faire monter les taux d'intérêt que l'État paie pour emprunter, donc le coût de la dette pour tous."
+      },
+      {
+        "titre": "La France entre en récession technique",
+        "texte": "Selon l'Insee, l'économie française a reculé deux trimestres d'affilée : c'est la définition d'une « récession technique ». Le ministre Roland Lescure appelle à un budget 2027 limitant le déficit à 5 % du PIB.",
+        "pourquoi": "Moins d'activité signifie souvent moins d'embauches et moins de recettes fiscales pour l'État."
+      },
+      {
+        "titre": "Thales veut racheter Lumibird",
+        "texte": "Le groupe de défense lance une OPA (offre de rachat de toutes les actions) sur le spécialiste des lasers, à 30,10 € par action. L'action Lumibird a bondi de 18 % vendredi.",
+        "pourquoi": "Les rachats montrent que la défense européenne investit pour grandir, un secteur très suivi en Bourse."
+      }
+    ],
+    "mot": {
+      "terme": "Note souveraine",
+      "definition": "C'est la « note de confiance » qu'une agence (S&P, Moody's, Fitch) donne à un pays, de AAA (le meilleur) à D (défaut de paiement). Elle est accompagnée d'une « perspective » (stable, positive ou négative) qui indique la direction probable de la prochaine décision.",
+      "exemple": "Vendredi, S&P a laissé la France à A+ mais avec une perspective négative : c'est un avertissement avant une possible baisse."
+    },
+    "actu": [
+      "🇫🇷 France : marches contre les violences sexistes et sexuelles ce samedi à 14h, à Paris (Panthéon–place d'Italie et République–Nation) et dans d'autres villes.",
+      "🌍 Monde : l'alliance vaccinale Gavi récupère 214 millions de dollars pour acheter le vaccin contre le paludisme ; au Royaume-Uni, une cyberattaque a mis hors ligne des services du ministère des Retraites.",
+      "💻 Tech : des puces Nvidia Blackwell auraient été introduites en contrebande en Chine ; le patron Jensen Huang doit témoigner devant le Congrès américain le 3 décembre.",
+      "🏉 Sport : rugby, l'Italie bat les Fidji 23-21 et l'Irlande domine l'Australie 38-14 vendredi."
+    ],
+    "a_surveiller": [
+      "Lundi 30 novembre : début des négociations commerciales annuelles entre supermarchés et industriels (elles influencent les prix en rayon).",
+      "Mardi 1er décembre : indice PMI de l'industrie (baromètre de l'activité des usines) pour novembre."
+    ],
+    "sources": [
+      "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html",
+      "https://www.moneyvox.fr/bourse/actualites/111472/0-58-pour-le-cac-40-opa-ia-le-journal-de-la-bourse-du-vendredi-27-novembre-2026",
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+      "https://tedpillows.substack.com/p/crypto-and-finance-market-report-834",
+      "https://www.shango.media/france-24-apres-lentree-de-la-france-en-recession-lagence-sp-menace-de-degrader-sa-note-souveraine-12093964",
+      "https://www.cnews.fr/france/2026-11-27/dette-sp-global-maintient-le-de-la-france-mais-menace-de-degrader-la-note-court",
+      "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868555",
+      "https://bytebrief.ai/brief/2026-11-28",
+      "https://progrugby.com/calendrier/journee-vendredi-27-novembre-2026-programme-tv-match-rugby/",
+      "https://www.sortiraparis.com/actualites/a-paris/articles/359003-manifestation-du-28-novembre-a-paris-contre-les-violences-sexistes-les-parcours",
+      "https://fr.tradingview.com/news/afp:85076312f5280:0/"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "titre": "Paris s'envole de 1,6 % pendant que Wall Street mange de la dinde",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 1.61,
+        "note": "Remonte à 8 109 points : 39 des 40 valeurs montent, menées par Stellantis (+8,9 %) et Renault (+5,7 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": null,
+        "note": "Bourse américaine fermée jeudi pour Thanksgiving ; elle rouvre ce vendredi pour une demi-séance."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": null,
+        "note": "Fermé aussi : il reste environ 14,5 % sous son record, signe que la tech traverse une passe difficile."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": 1.1,
+        "note": "Monte à 91,6 $ le baril après une frappe des Houthis (rebelles du Yémen) sur le port saoudien de Djeddah."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": 3.86,
+        "note": "La cryptomonnaie poursuit son rebond, vers 60 500 $ (chiffre en cours de séance)."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Rebond de l'automobile et des puces à Paris",
+        "texte": "Stellantis, Renault, Soitec (+7 %) et STMicroelectronics (+4,5 %) ont porté la hausse. Les analystes parlent de « rachats à bon compte » : des actions qui avaient beaucoup baissé redeviennent attractives.",
+        "pourquoi": "Le mouvement s'est fait avec peu d'échanges (Wall Street fermée) : plusieurs experts jugent la séance de vendredi comme le vrai test."
+      },
+      {
+        "titre": "Nouveaux droits de douane américains en vue",
+        "texte": "Washington propose de nouvelles taxes sur les importations venant de 14 partenaires, dont la Chine, le Japon et l'Union européenne. Elles n'entreraient pas en vigueur avant février ou mars.",
+        "pourquoi": "Ces taxes renchérissent les produits échangés et pèsent sur les entreprises exportatrices, y compris européennes."
+      },
+      {
+        "titre": "Nvidia sous surveillance",
+        "texte": "L'agence S&P Global Ratings a placé la note de crédit de Nvidia sous « surveillance négative », pour des questions de gouvernance. L'action a perdu 3,9 % mercredi.",
+        "pourquoi": "Nvidia est le symbole de l'IA en Bourse : ses difficultés influencent tout le secteur tech."
+      }
+    ],
+    "mot": {
+      "terme": "Volume d'échanges",
+      "definition": "C'est la quantité d'actions achetées et vendues pendant une séance. Un mouvement avec beaucoup d'échanges est jugé plus solide qu'un mouvement avec peu d'échanges.",
+      "exemple": "Jeudi, le CAC 40 a pris 1,6 % mais avec des volumes réduits car Wall Street était fermée : les experts restent donc prudents sur ce rebond."
+    },
+    "actu": [
+      "🇫🇷 Présidentielle : Marine Le Pen promet 6 milliards d'euros d'aide aux très petites entreprises et un impôt sur les sociétés progressif.",
+      "🌍 Ukraine : Donald Trump et le chef de l'OTAN, Mark Rutte, exhortent Moscou à ne pas étendre la guerre.",
+      "💻 Tech : la Commission européenne présente son « Quantum Act » pour soutenir l'industrie quantique avec un fonds souverain.",
+      "⚽ Ligue Europa : soirée mitigée pour les clubs français, Lyon tenu en échec par Lillestrøm et Marseille malmené."
+    ],
+    "a_surveiller": [
+      "Black Friday : Wall Street rouvre pour une demi-séance (clôture à 19 h, heure de Paris).",
+      "Le prix du pétrole, après la frappe en mer Rouge."
+    ],
+    "sources": [
+      "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-wall-street-celebre-thanksgiving-le-cac-40-cede-a-l-euphorie-et-termine-en-hausse-d-16-1174500.html",
+      "https://journalarta.com/en/2026/11/26/sp-500-slips-as-late-rebound-trims-pre-thanksgiving-losses/",
+      "https://hyperdash.com/news/european-stocks-rally-as-us-markets-close-for-thanksgiving-oil-jumps-on-red-sea-strike",
+      "https://abcnews.com/Business/wireStory/global-stocks-rise-tech-shares-rebound-us-closes-138462620",
+      "https://www.presse-evasion.fr/article/revue-presse-26-11-2026",
+      "https://finance.biggo.com/news/bef38756-5740-4079-8784-f2d501914c9b",
+      "https://www.france24.com/en/tv-shows/sports/20261127-lyon-held-and-marseille-pushed-in-mixed-europa-league-night-for-french-clubs"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "titre": "Panique sur l'IA, la Bourse de Paris résiste mieux",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": -0.75,
+        "note": "Recule à 7 981 points, emporté par Wall Street, mais limite la casse car Paris compte peu de valeurs tech."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -0.25,
+        "note": "Les 500 grandes entreprises américaines finissent en légère baisse après une séance très agitée."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -0.62,
+        "note": "L'indice tech a plongé jusqu'à environ -4 % en séance avant de remonter en fin de journée."
+      },
+      {
+        "nom": "Dow Jones",
+        "variation": 0.33,
+        "note": "Cet indice d'entreprises « classiques » efface ses pertes et termine dans le vert, au-dessus de 50 000 points."
+      },
+      {
+        "nom": "Or",
+        "variation": 1.65,
+        "note": "Le métal jaune grimpe à environ 3 620 $ l'once : les investisseurs inquiets s'y réfugient."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": 3.01,
+        "note": "La cryptomonnaie rebondit vers 60 800 $."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Nouvelle secousse sur les puces et l'IA",
+        "texte": "Nvidia a perdu près de 4 % (jusqu'à -8 % en séance) et, à Paris, STMicroelectronics (-4,7 %) et Schneider Electric (-4,2 %) ont reculé. La peur de l'IA s'est d'abord propagée en Asie (Kospi coréen -6 %).",
+        "pourquoi": "Les actions liées à l'IA pèsent très lourd en Bourse : quand elles tanguent, tout le marché vacille."
+      },
+      {
+        "titre": "Inflation américaine plus forte que prévu",
+        "texte": "L'indice PCE, la mesure des prix préférée de la Fed, atteint 3,8 % sur un an en octobre, du jamais-vu depuis environ trois ans. Les marchés parient désormais presque à 100 % sur une hausse des taux de la Fed le 9 décembre.",
+        "pourquoi": "Des taux plus hauts rendent les crédits plus chers et freinent l'économie… et souvent la Bourse."
+      },
+      {
+        "titre": "Washington menace de nouveaux droits de douane",
+        "texte": "Les États-Unis prévoient des taxes supplémentaires allant jusqu'à 20 % sur la Chine, l'UE et 12 autres partenaires, au plus tôt en janvier. Pour les produits européens, elles passeraient de 10 % à 15 %.",
+        "pourquoi": "Cela rendrait les produits européens plus chers aux États-Unis et pourrait pénaliser nos exportateurs."
+      }
+    ],
+    "mot": {
+      "terme": "Inflation sous-jacente",
+      "definition": "C'est la hausse des prix calculée sans l'énergie ni l'alimentation, deux postes qui bougent beaucoup d'un mois à l'autre. Elle donne une idée plus stable de la tendance de fond des prix, et les banques centrales la regardent de près.",
+      "exemple": "Aux États-Unis, l'inflation PCE totale est à 3,8 %, mais la version sous-jacente est à 3,3 %, au-dessus des 3,2 % attendus."
+    },
+    "actu": [
+      "🇫🇷 Journée de grève ce jeudi : SNCF (TGV, Intercités et TER très perturbés jeudi et vendredi), universités et rassemblements de policiers.",
+      "🌍 Ukraine : des drones ukrainiens ont frappé deux raffineries russes de Rosneft dans la région de Samara ; Moscou promet des représailles.",
+      "💻 Tech : à Paris, Bureau Veritas bondit de 6,6 % sur des rumeurs de rachat (démenties) et Rémy Cointreau de 13 % après ses résultats.",
+      "⚽ Ligue des champions : Lille renverse le Bayern Munich (2-1), le PSG accroché par la Roma (2-2)."
+    ],
+    "a_surveiller": [
+      "Wall Street est fermée pour Thanksgiving : peu d'échanges attendus en Europe aujourd'hui.",
+      "Indice de confiance des consommateurs allemands (GfK) ce matin."
+    ],
+    "sources": [
+      "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-baisse-entrainee-par-le-decrochage-de-wall-street-433969c54c4595bb9b96daa1793758d6",
+      "https://www.moneyvox.fr/bourse/actualites/111425/le-nasdaq-plonge-le-cac-40-limite-la-casse-les-infos-bourse-du-mercredi-25-novembre-2026",
+      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html",
+      "https://mavigilance.fr/jour/2026-11-26",
+      "https://www.agoravox.fr/actualites/international/article/point-sur-l-actualite-273996",
+      "https://www.kickfootball.fr/ligue-des-champions/ligue-des-champions-lille-renverse-le-bayern-le-psg-freine-liverpool-et-le-barca-assurent-204238"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "titre": "L'IA prend une pause, Sanofi s'offre un géant américain",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": -0.05,
+        "note": "Quasi stable : la forte hausse de Sanofi a compensé la chute des valeurs tech comme STMicroelectronics (-10 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -0.5,
+        "note": "Les 500 grandes entreprises américaines reculent, tirées vers le bas par la tech."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -1.48,
+        "note": "L'indice des valeurs tech rend une partie de son bond de lundi (+6,5 %) : les investisseurs encaissent leurs gains sur l'IA."
+      },
+      {
+        "nom": "Dow Jones",
+        "variation": 0.85,
+        "note": "À l'inverse, cet indice de grandes entreprises « classiques » termine au-dessus de 50 000 points."
+      },
+      {
+        "nom": "Pétrole",
+        "variation": null,
+        "note": "Le baril passe sous 90 $, son plus bas niveau depuis trois mois."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": null,
+        "note": "La cryptomonnaie repasse sous la barre des 60 000 $."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Sanofi s'offre l'américain Insmed",
+        "texte": "Le laboratoire français met plus de 30 milliards d'euros sur la table pour racheter ce spécialiste des maladies respiratoires, son plus gros achat depuis 2011. Son action a bondi d'environ 9 % mardi.",
+        "pourquoi": "Son médicament vedette, le Dupixent (près de 40 % de ses ventes), perdra ses brevets à partir de 2031 : Sanofi doit trouver de nouveaux relais de croissance."
+      },
+      {
+        "titre": "Coup de froid sur les puces et l'IA",
+        "texte": "Après une envolée lundi, les fabricants de puces ont chuté mardi (Nvidia, AMD, Micron…). Les investisseurs se sont tournés vers des secteurs jugés plus sûrs, comme la santé.",
+        "pourquoi": "Ça montre que l'enthousiasme pour l'IA reste fragile : la Bourse s'inquiète du prix élevé de ces actions et des énormes dépenses du secteur."
+      },
+      {
+        "titre": "Choose France : 42,5 milliards d'investissements",
+        "texte": "Emmanuel Macron a annoncé 42,5 milliards d'euros de nouveaux investissements industriels en France, dans le cadre du sommet Choose France.",
+        "pourquoi": "Ces projets peuvent créer des usines et des emplois sur le territoire."
+      }
+    ],
+    "mot": {
+      "terme": "Prise de bénéfices",
+      "definition": "C'est quand des investisseurs vendent une action qui a beaucoup monté pour empocher leur gain. Ces ventes en masse font souvent baisser le cours, même sans mauvaise nouvelle.",
+      "exemple": "Mardi, après +6,5 % lundi pour le Nasdaq, beaucoup ont vendu leurs actions tech pour sécuriser leurs gains : l'indice a reculé de 1,5 %."
+    },
+    "actu": [
+      "🇫🇷 Trains de nuit : l'État renonce aux 180 voitures-couchettes neuves et fera rénover les anciennes, pas avant 2032.",
+      "🌍 Climat : la COP31 se termine sans accord, les pays restant divisés sur les énergies fossiles.",
+      "🇪🇺 L'UE et l'Indonésie signent des accords commerciaux après dix ans de négociations.",
+      "💻 Tech : Huawei reconnu coupable par un jury fédéral américain sur 10 des 12 chefs d'accusation.",
+      "⛈️ Météo : 18 départements du Sud-Ouest et la Corse menacés par des orages ce mercredi."
+    ],
+    "a_surveiller": [
+      "États-Unis : chiffres de l'inflation (indice PCE d'octobre) et de la croissance (PIB révisé du 3e trimestre), suivis de près par la Fed.",
+      "Wall Street sera fermée demain jeudi pour Thanksgiving."
+    ],
+    "sources": [
+      "https://www.kotakneo.com/news/global-markets/wall-street-falls-as-ai-selloff-hits-nasdaq-and-sp-500-while-dow-jones-rises-423-points/",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-24-221148355.html",
+      "https://rekto.substack.com/p/mercredi-25-novembre-2026",
+      "https://www.leconseilpatrimoine.fr/la-matinale/la-matinale-2026-11-25/",
+      "https://www.planet.fr/meteo-18-departements-sont-menaces-par-des-orages-ce-mercredi-25-novembre-2026.3000519.817025.html"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "titre": "Le retour de Jensen Huang chez Nvidia fait s'envoler Wall Street : +6,5 % pour le Nasdaq",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": 1.48,
+        "note": "Paris finit à 8 044,84 points et repasse au-dessus des 8 000, porté par STMicro (+9 %) et Schneider (+4,2 %)."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": 4.73,
+        "note": "Grosse remontée à 7 237 points après sept baisses d'affilée qui l'avaient fait passer plus de 10 % sous son record."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": 6.51,
+        "note": "Les valeurs tech bondissent, emmenées par Nvidia (+31,6 %), sa plus forte hausse en plus de 20 ans."
+      },
+      {
+        "nom": "Euro/dollar",
+        "variation": -0.7,
+        "note": "L'euro recule à 1,0895 $ : le dollar est proche de son plus haut depuis 20 mois."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": -3.7,
+        "note": "Le baril tombe à 90,94 $ : les marchés craignent trop d'offre malgré les tensions au Moyen-Orient."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Nvidia rappelle son patron",
+        "texte": "Le conseil d'administration de Nvidia a rétabli Jensen Huang comme directeur général, avec effet immédiat, quelques jours après sa démission liée à un scandale. Son départ avait fait perdre au titre près de 28 % entre le 12 et le 20 novembre.",
+        "pourquoi": "Nvidia est le géant des puces pour l'IA : quand il tousse, toute la Bourse s'enrhume, et quand il rebondit, il entraîne tout le monde."
+      },
+      {
+        "titre": "L'économie française à la traîne",
+        "texte": "L'indice PMI de novembre, qui mesure l'activité des entreprises, recule à 46,2 en France, alors qu'il grimpe à 55 en Allemagne (plus haut depuis mars 2022) et à 51,7 pour la zone euro.",
+        "pourquoi": "Sous 50, l'activité se contracte : la France ralentit pendant que ses voisins accélèrent."
+      },
+      {
+        "titre": "Les taux français se détendent",
+        "texte": "Le taux d'emprunt de la France à 10 ans a baissé à 4,78 %, après des informations selon lesquelles Emmanuel Macron réfléchirait à inscrire une « règle d'or budgétaire » (limiter les déficits) dans la Constitution.",
+        "pourquoi": "Un taux plus bas veut dire que l'État paie moins cher pour emprunter, ce qui rassure sur les finances publiques."
+      }
+    ],
+    "mot": {
+      "terme": "Indice PMI",
+      "definition": "Le PMI est une note mensuelle obtenue en interrogeant les directeurs d'achat des entreprises sur leur activité. Au-dessus de 50, l'activité progresse ; en dessous, elle recule.",
+      "exemple": "En novembre, le PMI français est à 46,2 (activité en recul) alors que celui de l'Allemagne monte à 55 (activité en hausse)."
+    },
+    "actu": [
+      "🇫🇷 France : le Sénat veut porter à 15 000 € (au lieu de 750 €) l'amende pour fraude aux titres-restaurant.",
+      "🏦 Banques : BNP Paribas et LCL augmentent leurs frais dès janvier 2027 (+50 % sur l'offre Essentiel de LCL).",
+      "🌍 Monde : Donald Trump a salué le retour de Jensen Huang à la tête de Nvidia.",
+      "💻 Tech : Amazon lance « Amazon Family » en France, un abonnement Prime à 6,99 € pour deux adultes du même foyer.",
+      "⚽ Sport : la Ligue des champions reprend cette semaine, avec PSG – AS Rome mercredi 25 novembre."
+    ],
+    "a_surveiller": [
+      "10h : climat des affaires Ifo en Allemagne (le moral des entreprises allemandes).",
+      "16h : confiance des consommateurs aux États-Unis (Conference Board)."
+    ],
+    "sources": [
+      "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-forte-hausse-apres-le-retour-de-jensen-huang-chez-nvidia-11b1920cb69b54d55fa3cfc4500c3f05",
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213053319.html",
+      "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-propulse-par-wall-street-et-donc-par-l-ahurissant-comeback-de-jensen-huang-chez-nvidia-le-cac-40-termine-en-hausse-d-15-et-repasse-au-dessus-des-8000-points-1174281.html",
+      "https://www.boursorama.com/bourse/actualites/l-europe-se-redresse-l-economie-francaise-s-enfonce-007ca2dfb2016d16b6584accf57e811d",
+      "https://www.boursedirect.fr/fr/actualites/categorie/analyse-de-la-tendance-des-marches/agenda-macro-zonebourse-semaine-du-23-au-27-novembre-2026-zone-bourse-2bc061e0c46165f3ae2893f0c9ae5366af9a5cfe",
+      "https://rekto.substack.com/p/mardi-24-novembre-2026",
+      "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/357186-psg-vs-as-roma-on-november-25-2026-kickoff-time-tv-channel-and-streaming-in-france-and-abroad"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "titre": "Après le krach de vendredi, Wall Street prépare un rebond… mais l'Asie plonge encore",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": -1.89,
+        "note": "Vendredi, Paris a fini à 7 927,75 points, sous les 8 000 : cinquième baisse d'affilée."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -3.7,
+        "note": "Septième baisse de suite (6 910 points) : l'indice est maintenant plus de 10 % sous son record du 6 octobre."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -5.28,
+        "note": "Grosse chute des valeurs tech, Nvidia en tête (-14 %) : l'indice efface tous ses gains de 2026."
+      },
+      {
+        "nom": "Or",
+        "variation": -2.41,
+        "note": "Vers 3 538 $ l'once, au plus bas depuis plus d'un an : certains vendent même l'or pour couvrir leurs pertes."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": -4.86,
+        "note": "Retombé vers 58 900 $, sous la barre symbolique des 60 000 $."
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "variation": -0.5,
+        "note": "Autour de 92 $ le baril ce matin, soutenu par les tensions autour de l'Iran."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Rebond attendu à Wall Street",
+        "texte": "Ce matin, les contrats à terme sur le S&P 500 gagnent environ 1,9 % et ceux sur le Nasdaq près de 3 %, signe que les investisseurs s'attendent à une reprise à l'ouverture.",
+        "pourquoi": "Après une semaine aussi violente, un rebond est fréquent, mais il ne veut pas dire que la tempête est finie."
+      },
+      {
+        "titre": "La Corée du Sud dégringole",
+        "texte": "La Bourse de Séoul (Kospi) a chuté jusqu'à -5,8 % lundi, plombée par Samsung (-5,5 %) et SK Hynix (-4,9 %), deux géants des puces mémoire. Le gouvernement a réuni une cellule d'urgence et prépare un fonds de soutien, comme en 2008.",
+        "pourquoi": "Ces entreprises vendent beaucoup de puces pour l'IA : leur chute montre que la peur d'une bulle de l'IA touche toute la planète."
+      },
+      {
+        "titre": "Les investisseurs ont peur",
+        "texte": "Le VIX, qui mesure la nervosité des marchés, est monté vers 36 vendredi, son plus haut depuis avril 2025. Côté Fed, une gouverneure juge les taux encore pas assez élevés, alors que le ministre des Finances Scott Bessent met en garde contre un excès de rigueur.",
+        "pourquoi": "Des taux plus hauts rendent le crédit plus cher et pèsent sur les actions : chaque signal de la Fed compte en ce moment."
+      }
+    ],
+    "mot": {
+      "terme": "VIX (« indice de la peur »)",
+      "definition": "Le VIX mesure à quel point les investisseurs s'attendent à de grosses secousses sur le S&P 500 dans les 30 prochains jours. Autour de 15, le marché est calme ; au-delà de 30, il est très nerveux.",
+      "exemple": "Vendredi, avec la chute de Nvidia, le VIX a bondi d'environ 26 % pour atteindre près de 36."
+    },
+    "actu": [
+      "🇫🇷 France : Emmanuel Macron envisagerait de réunir le Congrès à Versailles en janvier pour inscrire une « règle d'or » budgétaire (retour à l'équilibre des comptes en 3 ans) dans la Constitution.",
+      "🌧️ Météo : vigilance orange dans l'Ain, le Jura, le Pas-de-Calais et en Corse (rafales jusqu'à 170 km/h au Cap Corse), fin de l'épisode prévue ce lundi matin.",
+      "🌍 Monde : la COP31 sur le climat, en Turquie, s'est terminée sur un échec après 44 heures de prolongations ; l'UE a rejeté un texte final qui ne mentionnait pas les énergies fossiles.",
+      "💻 Tech : en Corée du Sud, le ministre de l'Éducation a démissionné après un scandale de triche à l'aide de l'IA, quelques jours avant le grand examen d'entrée à l'université.",
+      "🏇 Sport : victoire qualifiée d'historique pour le cheval français Erdenali au Japon, et la jument Inmarosa qualifiée pour le Prix d'Amérique."
+    ],
+    "a_surveiller": [
+      "Aujourd'hui : indicateurs d'activité (PMI) en zone euro, au Royaume-Uni et aux États-Unis (15 h 45, heure de Paris), et l'ouverture de Wall Street pour confirmer ou non le rebond.",
+      "Cette semaine : inflation américaine (indice PCE) et Bourse de New York fermée jeudi pour Thanksgiving."
+    ],
+    "sources": [
+      "https://www.siasat.com/asian-shares-mostly-fall-after-sp-500-drops-3-7-pc-3584271/",
+      "https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount",
+      "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--23-november-2026-23112026",
+      "https://investinglive.com/news/investinglive-americas-fx-news-wrap-20-nov-stocks-get-hammered-as-nasdaq-plunges-5-28/",
+      "https://www.stl.news/us-stock-market-today-friday-nov-20-2026/",
+      "https://hdfcsky.com/news/bse-nse-sensex-november-23-2026-open-report-sensex-nifty-extend-rally-at-open-as-oil-eases-foreign-investors-keep-rotating-into-india-amid-global-ai-selloff",
+      "https://actu.orange.fr/france/les-trois-infos-a-retenir-du-dimanche-22-novembre-l-express-via-6medias-CNT000002tZ0QO.html",
+      "https://www.presse-evasion.fr/article/revue-presse-22-11-2026",
+      "https://www.titrespresse.com/30155062603/soir-europe-info"
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "titre": "Nvidia vit sa pire semaine depuis 2008 : ce qu'il faut retenir avant lundi",
+    "weekend": true,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": -5.27,
+        "note": "Cinq séances de baisse d'affilée : l'indice parisien finit la semaine à 7 927,75 points, sous la barre des 8 000."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -8.6,
+        "note": "Les 500 plus grandes entreprises américaines n'affichent plus que +0,9 % depuis le 1er janvier."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -10.0,
+        "note": "L'indice riche en valeurs tech est désormais en baisse de 2,7 % sur l'année 2026."
+      },
+      {
+        "nom": "Dow Jones",
+        "variation": -8.0,
+        "note": "Les 30 géants industriels américains ont aussi plongé : la chute ne touche pas que la tech."
+      }
+    ],
+    "recap_semaine": [
+      "Un mouvement de vente massif sur les actions liées à l'intelligence artificielle a fait chuter les Bourses du monde entier.",
+      "Nvidia a perdu 23 % en une semaine malgré des ventes record (115,8 milliards de dollars sur le trimestre), plombé par une enquête du gendarme boursier américain.",
+      "À Paris, les valeurs tech et industrielles ont souffert : STMicroelectronics (plus de -12 %), Worldline (plus de -15 %), Ubisoft (-23 %)."
+    ],
+    "actus_eco": [
+      {
+        "titre": "Nvidia dans la tourmente",
+        "texte": "Le géant des puces pour l'IA est sans patron depuis le départ de Jensen Huang le 12 novembre (sa directrice financière Colette Kress assure l'intérim) et selon Reuters, la SEC examine d'éventuels problèmes comptables. L'action vaut 48 % de moins que son record du 6 octobre.",
+        "pourquoi": "Une enquête ne prouve aucune faute, mais Nvidia pèse tellement lourd en Bourse que ses déboires entraînent tout le marché."
+      },
+      {
+        "titre": "Paris efface ses gains",
+        "texte": "Le CAC 40 a signé sa deuxième pire semaine de l'année, avec -1,89 % rien que vendredi.",
+        "pourquoi": "Même les entreprises européennes sont touchées quand les investisseurs fuient la tech américaine."
+      },
+      {
+        "titre": "Les taux longs américains restent élevés",
+        "texte": "Le taux d'emprunt de l'État américain à 10 ans tourne autour de 4,9 %, et la Fed évoque de possibles nouvelles hausses de taux.",
+        "pourquoi": "Quand on peut obtenir près de 5 % sans risque en prêtant à l'État, les actions deviennent moins attirantes."
+      }
+    ],
+    "mot": {
+      "terme": "Capitalisation boursière",
+      "definition": "C'est la valeur totale d'une entreprise en Bourse : le prix d'une action multiplié par le nombre d'actions existantes. Elle monte et descend chaque jour avec le cours de l'action.",
+      "exemple": "Après sa chute de la semaine, Nvidia est passée derrière Alphabet (Google) dans le classement des entreprises qui valent le plus cher en Bourse."
+    },
+    "actu": [
+      "🇫🇷 France : 6e samedi de mobilisation des Gilets jaunes, avec 21 500 manifestants à Paris selon la préfecture, 144 interpellations dans le pays et 9 policiers blessés à Bordeaux.",
+      "🌍 Monde : frappe russe sur Kryvyï Rih, ville natale de Zelensky, qui qualifie Poutine de « tueur » ; au Mexique, flambée de violences après une arrestation dans le milieu du narcotrafic.",
+      "💻 Tech : un chercheur d'Anthropic affirme qu'une IA l'a aidé à démontrer l'hypothèse de Riemann, l'un des plus célèbres problèmes de maths non résolus (affirmation encore à vérifier par les mathématiciens).",
+      "🏉 Sport : le XV de France a écrasé l'Argentine 45-17 au Stade de France, avec un doublé de Kalvin Gourgues, et affrontera l'Afrique du Sud pour le titre du Nations Championship."
+    ],
+    "a_surveiller": [
+      "Bourses fermées aujourd'hui : rendez-vous lundi pour voir si la chute continue ou si les marchés rebondissent.",
+      "Cette semaine : Bourse de New York fermée jeudi pour Thanksgiving, et chiffres de l'inflation américaine attendus."
+    ],
+    "sources": [
+      "https://www.abcbourse.com/marches/le-cac-40-chute-de-plus-de-5-et-signe-sa-deuxieme-pire-semaine-de-l-annee_706467",
+      "https://www.economiematin.fr/cac40-cloture-20-novembre-2026-baisse-527-0733",
+      "https://www.stl.news/u-s-stock-market-weekly-update-ending-nov-20-2026/",
+      "https://au.investing.com/news/stock-market-news/nvidia-shares-fall-115-as-report-of-sec-accounting-probe-adds-to-pressure-4787315",
+      "https://www.theweek.in/news/biz-tech/2026/11/21/nvidia-shares-plunge-ai-rally-unravels.html",
+      "https://fr.headtopics.com/news/france-6e-journee-gilets-jaunes-144-interpellations-et-90064606",
+      "https://fr.euronews.com/video/2026/11/21/linfo-du-jour-21-novembre-2026-soir",
+      "https://www.vavel.com/en/rugby/2026/11/21/1280151-france-vs-argentina-live-score-updates-rugby-nations-championship.html"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "titre": "Semaine noire en Bourse : la bulle de l'IA fait trembler les marchés",
+    "weekend": true,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": null,
+        "note": "Plus de 5 % de baisse sur la semaine (dont -1,89 % vendredi) : l'indice parisien repasse sous 8 000 points, sa 2e pire semaine de l'année."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -8.6,
+        "note": "Les 500 grandes entreprises américaines ont perdu 3,7 % rien que vendredi et entrent en « correction »."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -10.0,
+        "note": "L'indice des valeurs tech a chuté de 5,3 % vendredi et efface tous ses gains de 2026."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": null,
+        "note": "Autour de 59 000 $, il enchaîne une 7e semaine de baisse d'affilée, du jamais vu depuis 2022."
+      }
+    ],
+    "recap_semaine": [
+      "Les actions liées à l'intelligence artificielle se sont effondrées : les investisseurs doutent que les énormes dépenses dans les centres de données soient rentables.",
+      "Nvidia, le géant des puces pour l'IA, a perdu 14 % vendredi malgré de bons résultats, visé selon la presse par une enquête du gendarme boursier américain (SEC) sur ses comptes.",
+      "Anthropic, entré en Bourse le 18 novembre à 83 $, a reculé de 8,5 % vendredi à 88,91 $, mais reste au-dessus de son prix d'introduction."
+    ],
+    "actus_eco": [
+      {
+        "titre": "Le « krach de l'IA » touche le monde entier",
+        "texte": "Les fabricants de puces ont plongé vendredi (Micron, AMD, Broadcom autour de -12 à -14 %), entraînant les Bourses d'Asie et d'Europe ; à Paris, STMicroelectronics a perdu plus de 12 % sur la semaine.",
+        "pourquoi": "Quand un secteur qui a porté toute la hausse se retourne, c'est tout le marché qui baisse avec lui, y compris l'épargne placée en fonds indiciels."
+      },
+      {
+        "titre": "Ubisoft s'effondre de 23 %",
+        "texte": "L'éditeur français de jeux vidéo est tombé à 3,20 € : il prévoit des ventes bien plus faibles que prévu pour les fêtes, face à la sortie de GTA VI le 19 novembre.",
+        "pourquoi": "L'action a perdu plus de 96 % depuis 2018 et l'entreprise doit rembourser 675 M€ de dettes fin 2027 : sa situation reste fragile."
+      },
+      {
+        "titre": "La Fed tentée de remonter ses taux",
+        "texte": "Selon le compte rendu de sa dernière réunion, presque tous les membres de la banque centrale américaine jugent de nouvelles hausses de taux probables.",
+        "pourquoi": "Des taux plus élevés rendent le crédit plus cher et pèsent sur les actions, surtout les valeurs tech."
+      }
+    ],
+    "mot": {
+      "terme": "Correction",
+      "definition": "On parle de correction quand un indice boursier recule d'au moins 10 % par rapport à son dernier record. C'est plus qu'un simple coup de mou, mais moins grave qu'un « marché baissier » (baisse de 20 % ou plus).",
+      "exemple": "Vendredi, le S&P 500 et le Dow Jones ont fini environ 11 % sous leurs records : ils sont officiellement « en correction »."
+    },
+    "actu": [
+      "🇫🇷 France : « Acte VI » des Gilets jaunes ce samedi, avec les syndicats et organisations de jeunesse, pour les salaires, le logement et les prix de l'énergie ; à Paris, départ 14 h place de la République vers Nation.",
+      "🌍 Monde : l'Iran écarte le mémorandum d'Islamabad mais se dit ouvert à de nouvelles discussions avec Washington ; Trump juge les conditions iraniennes inacceptables.",
+      "🌎 Pérou : un séisme de magnitude 6,7 a frappé le centre du pays vendredi soir, faisant des dégâts matériels.",
+      "🚗 Tech/auto : la justice néerlandaise interdit la vente dans l'UE du SUV BYD Ti7, accusé de copier le design du Defender de Jaguar Land Rover.",
+      "🏉 Sport : France-Argentine ce samedi en rugby (Nations Championship), avec aussi Angleterre-Nouvelle-Zélande et Irlande-Afrique du Sud."
+    ],
+    "a_surveiller": [
+      "Les manifestations dans toute la France et dans six autres pays européens ce samedi.",
+      "Semaine prochaine : Bourse de New York fermée jeudi (Thanksgiving) et chiffres de l'inflation américaine attendus."
+    ],
+    "sources": [
+      "https://www.moneyvox.fr/bourse/actualites/111354/cac-40-en-baisse-de-pres-de-2-krach-de-ia-ubisoft-le-journal-de-la-bourse-du-vendredi-20-novembre-2026",
+      "https://www.abcbourse.com/marches/le-cac-40-chute-de-plus-de-5-et-signe-sa-deuxieme-pire-semaine-de-l-annee_706467",
+      "https://finchannel.com/nasdaq-falls-5-3-as-sp-500-and-dow-enter-corrections/142573/american-business-trends/stock-prices/2026/11/",
+      "https://stocktwits.com/news-articles/markets/equity/nasdaq-100-ends-worst-week-since-2020-s-and-p-500-in-correction-territory-as-ai-rout-sours-sentiment-ant-nvda-ttwo-zs-crwd-in-focus/cNbm3xQR91W",
+      "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
+      "https://www.sortiraparis.com/en/news/in-paris/articles/358378-yellow-vests-what-to-expect-in-paris-on-november-21-act-vi",
+      "https://libnanews.com/lessentiel-en-5-minutes-21-novembre-2026-8-h/",
+      "https://www.rugbypass.com/fr/fixtures/2026-11-20/"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "titre": "Wall Street chute pour la 6e séance d'affilée, malgré les débuts record d'Anthropic en Bourse.",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "variation": -0.81,
+        "note": "Clôture à 8 081 points : Paris était dans le vert le matin, puis a basculé dans le rouge."
+      },
+      {
+        "nom": "S&P 500",
+        "variation": -2.02,
+        "note": "Sixième baisse de suite (7 176 points) : la peur de nouvelles hausses de taux fait vendre presque tous les secteurs."
+      },
+      {
+        "nom": "Nasdaq",
+        "variation": -2.25,
+        "note": "Les valeurs tech reculent fort, AMD perd 7,7 % et Nvidia 3,3 %."
+      },
+      {
+        "nom": "Or",
+        "variation": -2.1,
+        "note": "Vers 3 664 $ l'once : quand les taux montent, l'or, qui ne rapporte pas d'intérêts, attire moins."
+      },
+      {
+        "nom": "Bitcoin",
+        "variation": null,
+        "note": "Reste sous les 63 000 $, dans le sillage de la baisse des actifs risqués."
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Anthropic fait ses débuts en Bourse",
+        "texte": "Le créateur de l'assistant Claude a vendu ses actions 83 $ pièce et levé environ 81 milliards de dollars, présentée comme la plus grosse introduction en Bourse de l'histoire. Le premier cours indiqué était de 104 $.",
+        "pourquoi": "C'est un test géant de la confiance des investisseurs dans l'intelligence artificielle, mais l'enthousiasme n'a pas suffi à faire remonter Wall Street."
+      },
+      {
+        "titre": "La Fed envisage de nouvelles hausses de taux",
+        "texte": "Le compte rendu de la réunion d'octobre de la banque centrale américaine montre que la plupart de ses membres envisagent d'augmenter encore les taux pour freiner l'inflation. Certains évoquent même une hausse de 0,5 point.",
+        "pourquoi": "Des taux plus hauts rendent l'emprunt plus cher et les placements sans risque plus attractifs, ce qui pèse sur les actions, surtout la tech."
+      },
+      {
+        "titre": "Nvidia recule malgré des résultats record",
+        "texte": "Le géant des puces a annoncé un chiffre d'affaires record de 115,8 milliards de dollars (+103 % en un an), mais son action a perdu 3,3 %. Le départ de son patron Jensen Huang, le 12 novembre, et une enquête de la Californie inquiètent.",
+        "pourquoi": "Nvidia est un baromètre de l'IA : quand même ses bons chiffres ne rassurent pas, c'est que le marché doute."
+      }
+    ],
+    "mot": {
+      "terme": "Rendement obligataire",
+      "definition": "C'est l'intérêt annuel que rapporte une obligation, c'est-à-dire un prêt fait à un État ou à une entreprise. Quand il monte, prêter devient plus rémunérateur et les actions paraissent moins intéressantes en comparaison.",
+      "exemple": "Le rendement de l'obligation américaine à 10 ans est autour de 5,07 % : prêter 1 000 $ à l'État américain rapporte environ 50 $ par an."
+    },
+    "actu": [
+      "🌍 Monde : la Cour internationale de justice devait rendre jeudi son arrêt sur l'accusation de génocide contre la Birmanie (Myanmar) envers les Rohingyas ; selon la presse, elle a conclu que la Birmanie avait commis un génocide.",
+      "🌍 Monde : après le sommet de l'APEC à Shenzhen avec Xi Jinping et Vladimir Poutine, Donald Trump juge difficile un accord de limitation des armes nucléaires, mais dit continuer à y travailler.",
+      "🇫🇷 France : feu vert (avec cinq réserves) du régulateur au contrat 2027-2034 d'Aéroports de Paris, qui vise jusqu'à 130 millions de passagers en 2034 ; l'action a pris 3,9 %.",
+      "💻 Tech : JPMorgan, Visa et Mastercard ont signalé une cyberattaque visant l'un de leurs prestataires.",
+      "🎾 Sport : la phase finale de la Coupe Davis se joue à Bologne du 24 au 29 novembre, sans la France, éliminée par le Canada en septembre."
+    ],
+    "a_surveiller": [
+      "Ce matin : indices PMI « flash » de novembre (France, Allemagne, zone euro), un sondage auprès des entreprises qui donne la température de l'activité.",
+      "16 h : moral des consommateurs américains (Université du Michigan)."
+    ],
+    "sources": [
+      "ABC Bourse (Agefi-Dow Jones)",
+      "MoneyVox",
+      "Motley Fool",
+      "Zonebourse (Reuters)",
+      "Al-Monitor (Reuters)",
+      "Reuters",
+      "Noovo (La Presse Canadienne)"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "titre": "Jour J pour Anthropic en Bourse, pendant que la Fed fait monter le dollar et chuter l'or.",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "note": "Deuxième jour de baisse à 8 147 points : les bons résultats de Nvidia n'ont aidé que la tech.",
+        "variation": -0.85
+      },
+      {
+        "nom": "S&P 500",
+        "note": "Cinquième baisse d'affilée, une première depuis juin : la peur de nouvelles hausses de taux pèse.",
+        "variation": -0.23
+      },
+      {
+        "nom": "Nasdaq",
+        "note": "Seul grand indice américain en hausse, porté par certaines valeurs tech.",
+        "variation": 0.42
+      },
+      {
+        "nom": "Euro/dollar",
+        "note": "L'euro recule vers 1,098 $ : le dollar est au plus haut depuis 19 mois.",
+        "variation": -0.22
+      },
+      {
+        "nom": "Or",
+        "note": "Environ 3 725 $ l'once, au plus bas depuis plus d'un an : l'or souffre quand les taux montent.",
+        "variation": -3.2
+      },
+      {
+        "nom": "Bitcoin",
+        "note": "Vers 62 500 $ : la crypto continue de glisser avec la hausse du dollar.",
+        "variation": -3.3
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Anthropic fixe son prix d'entrée en Bourse à 83 $",
+        "texte": "Le créateur de l'assistant Claude vendra ses actions 83 $ pièce, au-dessus de la fourchette prévue (70 à 78 $), signe d'une forte demande. Les échanges commencent aujourd'hui sur le Nasdaq sous le code « ANT ».",
+        "pourquoi": "C'est l'une des plus grosses introductions en Bourse de l'histoire, un test de la confiance des investisseurs dans l'IA."
+      },
+      {
+        "titre": "La Fed prépare de nouvelles hausses de taux",
+        "texte": "Le compte rendu de sa dernière réunion montre que presque tous ses membres jugent d'autres hausses probables pour calmer l'inflation. Le gouverneur Christopher Waller a même évoqué une hausse de 0,5 point dès décembre.",
+        "pourquoi": "Des taux plus élevés rendent le crédit plus cher et freinent souvent la Bourse, l'or et le bitcoin."
+      },
+      {
+        "titre": "Nvidia cherche toujours un patron",
+        "texte": "Malgré des ventes record, l'action Nvidia a fini en baisse de près de 3 % mercredi. Son conseil d'administration aurait approché Rene Haas, patron d'Arm, pour remplacer Jensen Huang.",
+        "pourquoi": "Nvidia pèse très lourd dans les indices : l'incertitude sur sa direction inquiète tout le marché."
+      }
+    ],
+    "mot": {
+      "terme": "Taux directeur",
+      "definition": "C'est le taux d'intérêt fixé par une banque centrale (la Fed aux États-Unis, la BCE en Europe). Il sert de base à tous les autres taux : quand il monte, emprunter coûte plus cher pour tout le monde.",
+      "exemple": "Si la Fed relève son taux directeur en décembre, les crédits immobiliers et les prêts aux entreprises américaines deviendront plus chers, ce qui doit freiner l'inflation."
+    },
+    "actu": [
+      "France/Russie : Moscou accuse Paris d'être « cobelligérant » après des révélations sur de petits groupes de militaires français en Ukraine (formation, sans troupes de combat) ; la ministre Alice Rufo juge cette réaction « absurde ».",
+      "Tech : Apple sera jugé en France pour obsolescence programmée de ses iPhone.",
+      "Logement : les députés ont voté un amendement du RN supprimant l'interdiction progressive de louer les « passoires thermiques ».",
+      "Tennis : Arthur Fils a battu Rafael Jodar au Masters de Turin, première victoire d'un Français dans ce tournoi depuis 2011."
+    ],
+    "a_surveiller": [
+      "Premiers échanges de l'action Anthropic (ANT) sur le Nasdaq, à partir de 15h30 heure de Paris.",
+      "Résultats de Walmart et inscriptions hebdomadaires au chômage aux États-Unis."
+    ],
+    "sources": [
+      "Boursorama (AFP, Reuters)",
+      "BFM Bourse",
+      "Zonebourse",
+      "Motley Fool",
+      "Babypips",
+      "franceinfo",
+      "RFI",
+      "Euronews",
+      "ATP Tour"
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "titre": "Nvidia pulvérise ses records… mais la Bourse doute encore de l'IA, et la Fed prépare d'autres hausses de taux.",
+    "weekend": false,
+    "marches": [
+      {
+        "nom": "CAC 40",
+        "note": "Deuxième jour de baisse (8 147 points), plombé par Alstom et Accor.",
+        "variation": -0.85
+      },
+      {
+        "nom": "S&P 500",
+        "note": "Environ -0,3 % quelques minutes avant la clôture : les grandes entreprises américaines hésitent.",
+        "variation": null
+      },
+      {
+        "nom": "Nasdaq",
+        "note": "Environ +0,3 % peu avant la clôture : la tech résiste, portée par l'attente de l'entrée en Bourse d'Anthropic.",
+        "variation": null
+      },
+      {
+        "nom": "Pétrole (Brent)",
+        "note": "Le baril recule à 91,6 $, ce qui peut aider à calmer l'inflation.",
+        "variation": -1.7
+      },
+      {
+        "nom": "Or",
+        "note": "Environ -3 % en séance : le métal précieux souffre quand on s'attend à des taux plus hauts.",
+        "variation": null
+      },
+      {
+        "nom": "Bitcoin",
+        "note": "Environ -2 % en séance, vers 62 400 $ : la crypto continue de glisser.",
+        "variation": null
+      }
+    ],
+    "recap_semaine": [],
+    "actus_eco": [
+      {
+        "titre": "Nvidia : records, mais l'action baisse",
+        "texte": "Le géant des puces pour l'IA a doublé ses ventes en un an (115,8 milliards de dollars sur le trimestre) et en prévoit 130 milliards au prochain. Pourtant, son action a perdu 2 à 3 % mercredi, car les investisseurs doutent de la rentabilité de l'IA et s'inquiètent de sa direction, sans PDG définitif depuis le départ de Jensen Huang.",
+        "pourquoi": "Nvidia sert de baromètre de l'IA : quand elle déçoit, toute la tech tremble."
+      },
+      {
+        "titre": "La Fed s'attend à d'autres hausses de taux",
+        "texte": "Le compte rendu de la dernière réunion de la banque centrale américaine montre que presque tous ses membres jugent probables de nouvelles hausses de taux pour ramener l'inflation à 2 %.",
+        "pourquoi": "Des taux plus hauts rendent l'emprunt plus cher et pèsent souvent sur les actions et l'or."
+      },
+      {
+        "titre": "Alstom et Accor tirent Paris vers le bas",
+        "texte": "Alstom (trains) a chuté de 7 % après une perte de 822 millions d'euros sur six mois ; Accor (hôtels) a perdu 4 % après un rachat jugé cher.",
+        "pourquoi": "Deux grands noms français en baisse suffisent à peser sur le CAC 40."
+      }
+    ],
+    "mot": {
+      "terme": "Introduction en Bourse (IPO)",
+      "definition": "C'est le moment où une entreprise vend pour la première fois ses actions au public, qui peut ensuite les acheter et les revendre en Bourse. Elle lève ainsi de l'argent pour financer son développement.",
+      "exemple": "Anthropic doit faire son entrée en Bourse jeudi sur le Nasdaq, sous le code « ANT », avec un prix visé entre 70 et 78 $ par action."
+    },
+    "actu": [
+      "Monde : Xi Jinping accueille Donald Trump à Shenzhen pour le sommet de l'APEC ; une rencontre avec Vladimir Poutine est prévue jeudi.",
+      "France : au lendemain de la grève contre la vie chère (146 000 manifestants selon le ministère, plus de 500 000 selon la CGT), la pression syndicale reste forte.",
+      "Tech : grosses pannes chez Apple (iCloud, Apple Pay) ; la NSA américaine a aussi subi une panne de son réseau interne, sans signe de cyberattaque.",
+      "États-Unis : la démocrate Mary Peltola remporte le siège de sénatrice de l'Alaska."
+    ],
+    "a_surveiller": [
+      "Jeudi : premiers échanges de l'action Anthropic (ANT) sur le Nasdaq, l'une des plus grosses introductions en Bourse de l'histoire.",
+      "Jeudi : résultats de Walmart et conclusions des « stress tests » de la BCE sur les grandes banques européennes."
+    ],
+    "sources": [
+      "BFM Bourse",
+      "MoneyVox",
+      "Yahoo Finance",
+      "StockTitan",
+      "Democracy Now",
+      "Euronews"
+    ]
+  }
 ]
